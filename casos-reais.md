@@ -5,7 +5,7 @@ nav_order: 5.5
 
 # Casos reais: IA na prática
 
-Casos reais do autor do curso, Carlos Correia, mostrados em vídeo no canal [@Carlos___Correia](https://www.youtube.com/@Carlos___Correia). Servem para veres os módulos aplicados a problemas concretos — incluindo os limites de cada caso e quem fez o quê. Nenhum deles é uma promessa de resultado: são exemplos de método, não de rendimento.
+Casos reais do autor do curso, Carlos Correia: uns mostrados em vídeo no canal [@Carlos___Correia](https://www.youtube.com/@Carlos___Correia), outros publicados como projetos abertos no GitHub, como o LuzCerta e o audio-recovery abaixo. Servem para veres os módulos aplicados a problemas concretos — incluindo os limites de cada caso e quem fez o quê. Nenhum deles é uma promessa de resultado: são exemplos de método, não de rendimento.
 
 <a id="vender-usados"></a>
 
@@ -74,6 +74,24 @@ Dois casos do mesmo método em pontos diferentes de maturidade: primeiro o despi
 - **Ilustra:** [módulo 08 — Segurança, privacidade, custos e verificação](modulos/08-seguranca-custos.md).
 - **Limite e autoria:** isto é um alerta de segurança real, não um caso de construir com IA. A lição do módulo é a inversa: aparelhos baratos e sem atualizações são uma superfície de risco, e a verificação começa antes da compra.
 - **Vídeo:** [Malware nas boxes Mecool](https://youtu.be/cTIbeyCmQB4)
+
+<a id="luzcerta"></a>
+
+## LuzCerta: comparar energia sem fazer contas à mão
+
+- **O que foi feito:** uma app Android que lê os dados da fatura e compara o custo em vários comercializadores, para decidir com números e não com publicidade. O cálculo é determinístico e corrige a matemática do LLM, com guardrails nos conselhos.
+- **Ilustra:** [módulo 05 — Apps sem saber programar](modulos/05-apps-sem-codigo.md) (construir a app), [módulo 06 — Ficheiros e dados](modulos/06-ficheiros-dados.md) (fatura e XLSX como dados, anonimizar antes de partilhar, reconciliar totais) e [módulo 08 — Segurança, privacidade, custos e verificação](modulos/08-seguranca-custos.md) (a fatura tem dados pessoais e não deve sair do telemóvel).
+- **Limite e autoria:** projeto do autor, feito com ajuda de IA, público e aberto: [repositório LuzCerta](https://github.com/Mafarricos/LuzCerta). Preços e tarifas mudam; confirma sempre na fonte oficial antes de trocar de contrato. Não é aconselhamento financeiro.
+- **Projeto para repetir:** compilar, instalar, alterar um texto ou um comercializador com fonte citada e recompilar; boas primeiras tarefas no repositório, como testes de cálculo com fatura fictícia.
+
+<a id="audio-recovery"></a>
+
+## Recuperar áudio com IA local, peça a peça
+
+- **O que foi feito:** uma ferramenta Windows/Python que junta peças de IA local para limpar e recuperar gravações degradadas, sem enviar a voz para a cloud.
+- **Ilustra:** o [trilho técnico](trilhos/tecnico.md) como exercício guiado avançado de montar o projeto no PC aos poucos. Pré-requisitos: PC Windows, Python instalado, espaço em disco para modelos e paciência para dependências; GPU NVIDIA/CUDA ajuda nas etapas avançadas, mas não é obrigatória para o primeiro checkpoint.
+- **Checkpoints:** 1) ambiente Python a correr e testes a passar; 2) clipes sintéticos com falha simulada recuperados com DSP/RMS e medidos; 3) ler o código com o agente e explicar FFT/VAD/RMS; 4) só depois explorar Silero e RVC com a própria voz.
+- **Limite e autoria:** funcionalidade isolada do autor, pública e aberta: [repositório audio-recovery](https://github.com/Mafarricos/audio-recovery). Modelos de voz têm licenças e termos próprios; lê-os antes de usar ou partilhar resultados. Nunca clones nem uses a voz de outra pessoa sem autorização dela.
 
 ## Uma nota de honestidade
 

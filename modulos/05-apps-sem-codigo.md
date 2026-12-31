@@ -67,8 +67,6 @@ Próxima funcionalidade que pediria: ...
 - [ ] Sei onde estão o ficheiro e os dados, e tenho cópia de segurança.
 - [ ] Testei pelo menos 3 casos maus (vazio, formato errado, reabrir).
 
-Usa o [template de especificação de app](../templates/especificacao-app.md), vê o diário de testes no [exemplo resolvido de app sem código](../exemplos/app-sem-codigo-exemplo.md) e experimenta no navegador a [app HTML de despesas pronta a abrir](../exemplos/dados/despesas-exemplo.html).
-
 ## Teste do módulo (passa/não passa)
 Pede uma alteração nova que não estava na especificação (ex.: «acrescenta um gráfico de barras por categoria») e integra-a sem perder dados nem partir o resto. **Passas se:** conseguires especificar, testar e, se correr mal, voltar à cópia anterior sozinho. É isto, na prática, «fazer apps sem saber programar»: não é o primeiro pedido, é o ciclo especificar → testar → corrigir.
 
@@ -80,4 +78,4 @@ Pede à IA que te explique o teu próprio ficheiro em linguagem simples, secçã
 
 ## Ver na prática
 
-> **Ver na prática:** a [primeira versão pública do AutoCut](../casos-reais.md#autocut), a [ferramenta BadBox](../casos-reais.md#badbox) e a [execução do CleanYourTV](../casos-reais.md#cleanyourtv), projeto open-source de outra pessoa.
+> **Ver na prática:** a [primeira versão pública do AutoCut](../casos-reais.md#autocut), o [LuzCerta](../casos-reais.md#luzcerta), app Android aberta para comparar tarifas a partir da fatura, a [ferramenta BadBox](../casos-reais.md#badbox) e a [execução do CleanYourTV](../casos-reais.md#cleanyourtv), projeto open-source de outra pessoa.

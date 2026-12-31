@@ -49,4 +49,4 @@ As do [fontes-gratuitas.md](../fontes-gratuitas.md), trilho técnico: Generative
 
 ## Ver na prática
 
-> **Ver na prática:** [IA local com Ollama a controlar o PC, offline](../casos-reais.md#ia-local-pc), com os cuidados de controlo do módulo 08.
+> **Ver na prática:** [IA local com Ollama a controlar o PC, offline](../casos-reais.md#ia-local-pc), com os cuidados de controlo do módulo 08, e o [audio-recovery](../casos-reais.md#audio-recovery), exercício guiado avançado de montar um projeto no PC aos poucos, com checkpoints.
