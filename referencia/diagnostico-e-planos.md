@@ -41,7 +41,7 @@ Escolhe pelo tempo que tens de verdade, não pelo que gostavas de ter. Os três 
 
 ### Plano A — 7–8 semanas (o plano principal)
 
-4–5 horas por semana, como no [README](../README.md) — cerca de 30–40 horas de prática no total, somando módulos (26–33 horas), diagnóstico inicial e final, projeto e uso real entre sessões. É o plano recomendado para quem trabalha: dá tempo para usar cada módulo em tarefas reais entre sessões, e a oitava semana é a margem para o projeto em uso real, não tempo a mais de leitura.
+4–5 horas por semana, como na [página inicial](../index.md) — cerca de 30–40 horas de prática no total, somando módulos (26–33 horas), diagnóstico inicial e final, projeto e uso real entre sessões. É o plano recomendado para quem trabalha: dá tempo para usar cada módulo em tarefas reais entre sessões, e a oitava semana é a margem para o projeto em uso real, não tempo a mais de leitura.
 
 ### Plano B — 30 minutos por dia
 

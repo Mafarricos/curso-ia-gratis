@@ -44,6 +44,7 @@ Esta separação — **gerar, depois criticar, só depois corrigir** — é a t�
 4. **Pedir incerteza explícita** — «marca [VERIFICAR] o que não souberes; não inventes números/datas/nomes».
 5. **Iterar com feedback concreto** — «encurta 30%, mantém os 3 números, tom mais direto» vence «melhora isto» sempre.
 6. **Pedir alternativas** — «dá-me 3 versões: curta, formal e bem-humorada» e escolhes, em vez de aceitares a primeira.
+7. **Entrevista inversa (quando não sabes o que falta)** — termina o pedido com: «Antes de responderes, faz-me até 3 perguntas sobre o contexto que te falta para fazeres um trabalho rigoroso.» A própria IA ajuda-te a fechar a especificação.
 
 ## Agora tu, passo a passo
 1. Escolhe 5 tarefas que repetes na vida real, uma de cada área: trabalho, finanças pessoais, estudo/aprendizagem, casa e conteúdo/comunicação.

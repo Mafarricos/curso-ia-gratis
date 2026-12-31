@@ -1,7 +1,7 @@
 ---
 title: "Exemplo resolvido — Biblioteca de prompts (módulo 02)"
 parent: "Exemplos resolvidos"
-nav_order: 1
+nav_order: 2
 ---
 
 # Exemplo resolvido — Biblioteca de prompts (módulo 02)

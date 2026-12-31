@@ -2,6 +2,8 @@
 
 IA na Prática — curso gratuito e aberto em português
 
+Por **Carlos Correia**, do canal de YouTube [@Carlos___Correia](https://www.youtube.com/@Carlos___Correia) — onde podes ver estes métodos aplicados em [casos reais](casos-reais.md).
+
 Bases transferíveis, exercícios verificáveis e fontes oficiais gratuitas, tudo no mesmo sítio.
 
 **Começa aqui:** faz o [diagnóstico inicial](referencia/diagnostico-e-planos.md) (10 minutos), escolhe um plano de estudo e, se quiseres, um [trilho](#trilhos-por-perfil) para o teu perfil. Depois segue os módulos pela ordem — cada um termina com uma entrega tua e um teste passa/não passa.
@@ -80,20 +82,24 @@ Para consultares durante e depois do curso:
 - [Escolher ferramentas](referencia/escolher-ferramentas.md) — grátis, pago ou local, decididos com as tuas tarefas, não com marketing.
 - [Pesquisar com IA e fontes](referencia/pesquisa-e-fontes.md) — fontes primárias, citações confirmadas, decisões registadas.
 - [Falhas frequentes e correções](referencia/falhas-e-correcoes.md) — sintoma → causa → correção, e frases que funcionam.
+- [Usar voz, fotografia e transcrição](referencia/voz-imagem-e-reunioes.md) — ditar pedidos, fotografar em segurança e transcrever com consentimento.
+- [Privacidade, RGPD e regras de IA em Portugal e na UE](referencia/privacidade-rgpd-e-regras-ue.md) — proteção de dados, direitos de autor e AI Act na prática.
 - [Banco de exercícios](exercicios/banco-de-exercicios.md) — 24 exercícios curtos com entrega verificável, por área da vida.
 
 ## Templates reutilizáveis
 
 Copiar, preencher, guardar na tua pasta do curso:
 
-- [Prompt de tarefa](templates/prompt-tarefa.md) · [Verificação de um resultado](templates/verificacao.md) · [Fluxo repetível](templates/fluxo-repetivel.md)
+- [Manual pessoal do assistente](templates/manual-pessoal.md) · [Prompt de tarefa](templates/prompt-tarefa.md) · [Verificação de um resultado](templates/verificacao.md) · [Fluxo repetível](templates/fluxo-repetivel.md)
 - [Limites de um agente](templates/limites-agente.md) · [Decidir com ajuda da IA](templates/decisao.md) · [Sessão de estudo](templates/estudo.md) · [Especificação de uma app](templates/especificacao-app.md)
 
 ## Exemplos resolvidos
 
 Entregas preenchidas, para veres o nível de detalhe esperado antes de fazeres as tuas:
 
-- [Biblioteca de prompts](exemplos/biblioteca-de-prompts-exemplo.md) (módulo 02) · [Fluxo documentado](exemplos/fluxo-documentado-exemplo.md) (módulo 03) · [Limites de um agente](exemplos/limites-agente-exemplo.md) (módulo 04)
+- [Manual pessoal](exemplos/manual-pessoal-exemplo.md) (módulo 01) · [Biblioteca de prompts](exemplos/biblioteca-de-prompts-exemplo.md) (módulo 02) · [Fluxo documentado](exemplos/fluxo-documentado-exemplo.md) (módulo 03)
+- [Limites de um agente](exemplos/limites-agente-exemplo.md) (módulo 04) · [App sem código](exemplos/app-sem-codigo-exemplo.md) (módulo 05) · [Análise de dados](exemplos/analise-dados-exemplo.md) (módulo 06) · [Uma peça, três formatos](exemplos/conteudo-tres-formatos-exemplo.md) (módulo 07)
+- Ficheiros prontos para treinar: [app HTML de despesas](exemplos/dados/despesas-exemplo.html) (módulo 05) · [extrato CSV fictício](exemplos/dados/extrato-treino.csv) (módulo 06)
 
 ## Ficaste preso? Feedback
 

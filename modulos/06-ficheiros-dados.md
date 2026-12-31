@@ -20,7 +20,7 @@ Antes de colares ou carregares qualquer documento:
 
 **Três armadilhas práticas:** 1) Riscar o nome num PDF com um marcador digital pode deixar o texto escondido por baixo — para anonimizar, trabalha a partir do CSV ou copia só as colunas data/descrição/valor para um documento novo. 2) CSV português usa muitas vezes `;` como separador e vírgula nos decimais (12,50); se a folha de cálculo mostrar tudo numa coluna só, importa com separador `;`. 3) Fotografias de talões podem levar localização nos metadados: fotografa só o papel, sem pessoas nem moradas à volta.
 
-**Sem dados teus à mão?** Treina com estes movimentos fictícios e confere os totais: Supermercado 42,30 + 18,75; Transportes (Via Verde) 9,60; Subscrição música 6,99; Farmácia 23,40; Café 4,50 + 4,50; Transferência recebida 200,00. Totais certos: Supermercado 61,05 · Transportes 9,60 · Subscrições 6,99 · Saúde 23,40 · Lazer 9,00. Se a IA der outros números, já tens o teu primeiro erro para registar.
+**Sem dados teus à mão?** Descarrega o [extrato CSV fictício de treino (`extrato-treino.csv`)](../exemplos/dados/extrato-treino.csv) (24 movimentos com separador `;`) e confere os totais contra este gabarito: Supermercado 246,80 € · Casa 109,80 € · Saúde 74,40 € · Transportes 62,65 € · Subscrições 40,95 € · Lazer 25,50 € (total de saídas: 560,10 €; entradas: 1 450,00 €). Se preferires colar só algumas linhas rápidas no chat, usa estes movimentos curtos: Supermercado 42,30 + 18,75 (61,05) · Transportes 9,60 · Subscrição música 6,99 · Farmácia 23,40 · Café 4,50 + 4,50 (9,00) · Transferência recebida 200,00. Se a IA der outros números, já tens o teu primeiro erro para registar.
 
 ## Exemplo guiado: para onde foi o dinheiro este mês
 **Situação:** tens o extrato do banco em PDF/CSV e queres perceber os gastos sem entregar a tua vida a um servidor.
@@ -39,7 +39,7 @@ Dados: [COLAR CSV]
 ```
 **Passo 3 — confere (não saltes):** soma tu, na folha de cálculo, o total de uma categoria e compara. Confere o maior movimento contra o extrato original. Se um total não bater, pede: «o total de Supermercado não confere com a minha soma de X; lista os movimentos que incluíste nessa categoria».
 
-**O que observar:** a IA é rápida a classificar e a resumir, mas pode somar mal ou classificar com confiança o que não percebeu. O teu trabalho é conferir amostras e totais — 10 minutos que transformam «acho que gasto muito» em números em que confias.
+**O que observar:** a IA é rápida a classificar e a resumir, mas pode somar mal ou classificar com confiança o que não percebeu. O teu trabalho é conferir amostras e totais — 10 minutos que transformam «acho que gasto muito» em números em que confias. Melhor ainda: pede à IA **a fórmula para a tua folha de cálculo** («dá-me a fórmula para Excel em português de Portugal, com `;`, para somar tudo o que contenha Continente ou Pingo Doce») — assim quem calcula ao cêntimo é a folha, não o modelo.
 
 ## Agora tu, passo a passo
 1. Escolhe um conjunto de dados teu: extrato de um mês, talões de compras, registo de treinos, inventário de casa, lista de clientes (anonimizada).
@@ -67,6 +67,8 @@ Decisão que tomei com isto: ...
 - [ ] Dados anonimizados antes de partilhar; original guardado intocado.
 - [ ] Conferi totais e classificações contra o original e registei erros.
 - [ ] A análise responde a uma pergunta concreta e levou a uma decisão.
+
+Vê uma entrega preenchida, incluindo um erro de soma apanhado na conferência: [exemplo resolvido de análise de dados](../exemplos/analise-dados-exemplo.md).
 
 ## Teste do módulo (passa/não passa)
 Introduz de propósito um erro nos dados (duplica um movimento grande) sem dizeres à IA, e pede a análise outra vez. **Passas se:** o teu processo de conferência apanhar o duplicado. Se não apanhar, o teu ponto de verificação está fraco — reforça-o (ex.: conferir sempre o maior movimento e o total geral contra o extrato).

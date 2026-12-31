@@ -5,7 +5,7 @@ nav_order: 10
 ---
 
 # 09 — Aprender com IA e manter-se atualizado sem FOMO
-**Tempo:** 2–3 h + diagnóstico final · **Entrega:** sistema de aprendizagem teu + plano de manutenção de 30 minutos por mês
+**Tempo:** 2–3 h + diagnóstico final · **Entrega:** sistema de aprendizagem teu + plano de manutenção mensal (2× 30 min)
 
 ## Objetivo
 - Usar a IA para aprenderes coisas novas de verdade — não só para obteres respostas.
@@ -48,22 +48,22 @@ Usa o [template de sessão de estudo](../templates/estudo.md) para repetires ist
 
 O campo muda todas as semanas; a tua competência não precisa de mudar ao mesmo ritmo. O que muda depressa são nomes, preços e funcionalidades. O que fica: especificar bem, dar contexto, verificar, definir limites. É por isso que este curso treina o que fica.
 
-**Plano de manutenção — 30 minutos por mês:**
+**Plano de manutenção — 45 a 60 minutos por mês (ou 2 sessões de 30 minutos):**
 
-1. **Retesta as tuas 5 tarefas** ([Escolher ferramentas](../referencia/escolher-ferramentas.md)) na ferramenta que usas. Melhorou, piorou, igual? Regista em 3 linhas.
-2. **Revê o registo de erros** do mês: há um padrão novo? Um limite teu precisa de ajuste?
-3. **Uma novidade, com critério:** escolhe no máximo uma funcionalidade ou ferramenta nova para experimentar — só se resolver um problema que tens registado. O resto é ruído com boa fotografia.
-4. **Revê custos e permissões:** subscrições, renovações, o que os teus agentes podem fazer. Autonomia concedida e esquecida é o risco que cresce em silêncio.
-5. **Atualiza a biblioteca:** prompts que já não usas saem; os que funcionaram entram com o critério de verificação.
+1. **Sessão 1 (30 min) — Retesta as tuas 5 tarefas** ([Escolher ferramentas](../referencia/escolher-ferramentas.md)) na ferramenta que usas (melhorou, piorou, igual? regista em 3 linhas) e **revê o registo de erros** do mês (há um padrão novo? um limite teu precisa de ajuste?).
+2. **Sessão 2 (15–30 min) — Novidade com critério, custos e biblioteca:**
+   - **Uma novidade, no máximo:** experimenta uma funcionalidade ou ferramenta nova só se resolver um problema que tens registado. O resto é ruído com boa fotografia.
+   - **Custos e permissões:** revê subscrições, renovações e o que os teus agentes podem fazer. Autonomia concedida e esquecida é o risco que cresce em silêncio.
+   - **Biblioteca:** prompts que já não usas saem; os que funcionaram entram com o critério de verificação.
 
 **Sinais de que estás a perseguir FOMO em vez de competência:** trocas de ferramenta todos os meses; sabes os nomes dos modelos novos mas não tens um fluxo documentado; pagas três subscrições e usas uma; consomes mais conteúdo sobre IA do que tempo a fazer coisas com ela.
 
-Conta com **45–60 minutos por mês** de manutenção, ou divide: 30 minutos para retestar as 5 tarefas e rever erros, 30 minutos noutro dia para novidade, custos e biblioteca. Trinta minutos para tudo é a receita para não fazer nada.
+Dividir em **duas sessões curtas de 30 minutos** funciona melhor do que tentar despachar tudo a correr numa única meia hora — que é a receita para saltar a revisão de custos e permissões.
 
 ## Agora tu, passo a passo
 
 1. Escolhe um tema que queres mesmo aprender e faz a sessão de 45 minutos do exemplo guiado, com o template de estudo.
-2. Agenda os 30 minutos mensais de manutenção no calendário — recorrente, com o plano acima colado na nota do evento.
+2. Agenda a manutenção mensal no calendário (uma sessão de 45–60 minutos ou duas de 30 minutos) — recorrente, com o plano acima colado na nota do evento.
 3. Repete o [diagnóstico](../referencia/diagnostico-e-planos.md) e compara com o inicial, item a item. Onde a pontuação não subiu, é aí que está o teu próximo exercício — não num curso novo.
 4. Organiza a pasta do curso como portefólio: entregas, registos de erros, decisões. Remove dados pessoais se um dia a mostrares.
 

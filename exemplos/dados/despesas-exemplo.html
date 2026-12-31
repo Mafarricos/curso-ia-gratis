@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Despesas da Casa — Exemplo Módulo 05 (IA na Prática)</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #334155;
+      --border: #475569;
+      --border-soft: #cbd5e1;
+      --primary: #0b57d0;
+      --primary-hover: #0842a0;
+      --primary-contrast: #ffffff;
+      --danger: #b91c1c;
+      --danger-hover: #991b1b;
+      --focus: #0b57d0;
+      --highlight-bg: #eff6ff;
+      --error-bg: #fef2f2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.5;
+      background: var(--bg);
+      color: var(--text);
+      padding: 1rem;
+    }
+
+    main {
+      max-inline-size: 56rem;
+      margin-inline: auto;
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    header, section {
+      background: var(--surface);
+      border: 2px solid var(--border-soft);
+      border-radius: 0.75rem;
+      padding: 1.25rem;
+    }
+
+    h1 {
+      margin: 0 0 0.25rem;
+      font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+    }
+
+    h2 {
+      margin: 0 0 0.85rem;
+      font-size: 1.15rem;
+    }
+
+    p {
+      margin: 0.25rem 0;
+      color: var(--muted);
+    }
+
+    .form-grid {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.3rem;
+    }
+
+    label {
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .hint {
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    .error-msg {
+      font-size: 0.875rem;
+      color: var(--danger);
+      font-weight: 600;
+      min-block-size: 1.25rem;
+    }
+
+    input, select, button {
+      font: inherit;
+      font-size: max(1rem, 1em);
+      min-block-size: 48px;
+      border-radius: 0.5rem;
+    }
+
+    @media (pointer: coarse) {
+      input, select, button {
+        min-block-size: 52px;
+      }
+    }
+
+    input, select {
+      padding: 0.65rem 0.75rem;
+      border: 2px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+    }
+
+    input:user-invalid,
+    input[aria-invalid="true"] {
+      border-color: var(--danger);
+      background: var(--error-bg);
+    }
+
+    :is(input, select, button, .table-wrapper):focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    button {
+      padding: 0.65rem 1.1rem;
+      font-weight: 700;
+      border: 2px solid transparent;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--primary-contrast);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg);
+    }
+
+    .btn-danger {
+      background: var(--danger);
+      color: #ffffff;
+    }
+
+    .btn-danger:hover {
+      background: var(--danger-hover);
+    }
+
+    .btn-small {
+      min-block-size: 44px;
+      padding: 0.4rem 0.85rem;
+      font-size: 0.95rem;
+    }
+
+    .actions-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-block-start: 1rem;
+      align-items: center;
+    }
+
+    .summary-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem;
+      background: var(--highlight-bg);
+      border: 2px solid var(--primary);
+      border-radius: 0.65rem;
+      padding: 1rem;
+      margin-block-end: 1rem;
+    }
+
+    .total-badge {
+      font-size: clamp(1.4rem, 3vw, 1.9rem);
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .cat-grid {
+      display: grid;
+      gap: 0.6rem;
+      grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr));
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .cat-card {
+      border: 1px solid var(--border-soft);
+      border-radius: 0.5rem;
+      padding: 0.65rem 0.8rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+
+    .status-banner {
+      font-weight: 600;
+      color: var(--primary);
+      min-block-size: 1.5rem;
+      margin-block-start: 0.5rem;
+    }
+
+    .table-wrapper {
+      overflow: auto;
+      max-inline-size: 100%;
+      max-block-size: min(30rem, 75vh);
+      container-type: inline-size;
+      border: 1px solid var(--border-soft);
+      border-radius: 0.5rem;
+    }
+
+    table {
+      inline-size: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      --label-2: "Categoria";
+      --label-3: "Valor";
+      --label-4: "Nota";
+      --label-5: "Ação";
+    }
+
+    caption {
+      text-align: start;
+      padding: 0.75rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    th, td {
+      padding: 0.75rem;
+      text-align: start;
+      border-block-end: 1px solid var(--border-soft);
+      vertical-align: middle;
+    }
+
+    thead {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 1;
+      background: var(--bg);
+    }
+
+    tbody th {
+      position: sticky;
+      inset-inline-start: 0;
+      background: var(--surface);
+      font-weight: 700;
+    }
+
+    .valor-col {
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .empty-state {
+      padding: 1.25rem;
+      text-align: center;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    @container (width < 560px) {
+      table, thead, tbody, tr, th, td {
+        display: block;
+      }
+
+      thead {
+        display: none;
+      }
+
+      tr {
+        margin: 0.75rem;
+        border: 2px solid var(--border-soft);
+        border-radius: 0.5rem;
+        overflow: hidden;
+      }
+
+      tbody th {
+        position: sticky;
+        inset-block-start: 0;
+        z-index: 2;
+        background: var(--bg);
+      }
+
+      td::before {
+        font-weight: 700;
+        color: var(--muted);
+      }
+
+      td:nth-child(2)::before { content: var(--label-2) ": "; }
+      td:nth-child(3)::before { content: var(--label-3) ": "; }
+      td:nth-child(4)::before { content: var(--label-4) ": "; }
+      td:nth-child(5)::before { content: ""; }
+    }
+
+    dialog {
+      border: 2px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 1.25rem;
+      max-inline-size: min(26rem, 92vw);
+      color: var(--text);
+      background: var(--surface);
+    }
+
+    dialog:modal {
+      overscroll-behavior: contain;
+    }
+
+    dialog::backdrop {
+      background: rgba(15, 23, 42, 0.55);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+
+    dialog h1 {
+      font-size: 1.2rem;
+      margin-block-end: 0.5rem;
+    }
+
+    .dialog-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 0.75rem;
+      margin-block-start: 1.25rem;
+    }
+
+    footer {
+      font-size: 0.9rem;
+      color: var(--muted);
+      padding-inline: 0.25rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Despesas da Casa</h1>
+      <p>App de exemplo do <strong>Módulo 05 — IA na Prática</strong>. Funciona offline num único ficheiro; os dados ficam apenas no navegador deste aparelho (<code>localStorage</code>).</p>
+    </header>
+
+    <section aria-labelledby="titulo-adicionar">
+      <h2 id="titulo-adicionar">Registar despesa</h2>
+      <form id="form-despesa" aria-labelledby="titulo-adicionar" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="campo-valor">Valor (€) *</label>
+            <input
+              id="campo-valor"
+              name="valor"
+              type="text"
+              inputmode="decimal"
+              autocomplete="off"
+              required
+              aria-describedby="ajuda-valor erro-valor"
+              enterkeyhint="next">
+            <span id="ajuda-valor" class="hint">Aceita vírgula ou ponto (ex.: 12,50).</span>
+            <span id="erro-valor" class="error-msg" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="campo-categoria">Categoria *</label>
+            <select id="campo-categoria" name="categoria" required>
+              <option value="Supermercado">Supermercado</option>
+              <option value="Casa">Casa</option>
+              <option value="Transportes">Transportes</option>
+              <option value="Saúde">Saúde</option>
+              <option value="Lazer">Lazer</option>
+              <option value="Outros">Outros</option>
+            </select>
+            <span class="hint">Escolhe o grupo principal.</span>
+          </div>
+
+          <div class="field">
+            <label for="campo-data">Data *</label>
+            <input id="campo-data" name="data" type="date" required>
+            <span class="hint">Filtra o resumo pelo mês escolhido abaixo.</span>
+          </div>
+
+          <div class="field">
+            <label for="campo-nota">Nota (opcional)</label>
+            <input
+              id="campo-nota"
+              name="nota"
+              type="text"
+              maxlength="80"
+              enterkeyhint="done"
+              aria-describedby="ajuda-nota">
+            <span id="ajuda-nota" class="hint">Ex.: Pingo Doce, fatura da luz (máx. 80 carateres).</span>
+          </div>
+        </div>
+
+        <div class="actions-row">
+          <button type="submit" class="btn-primary">Adicionar despesa</button>
+          <button type="button" id="btn-exemplos" class="btn-secondary">Carregar 5 despesas de teste</button>
+        </div>
+        <div id="estado-accao" class="status-banner" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section aria-labelledby="titulo-resumo">
+      <div class="actions-row" style="margin-block-start: 0; margin-block-end: 1rem; justify-content: space-between;">
+        <h2 id="titulo-resumo" style="margin: 0;">Resumo do mês</h2>
+        <div class="field" style="flex-direction: row; align-items: center; gap: 0.5rem;">
+          <label for="filtro-mes">Mês:</label>
+          <input id="filtro-mes" name="filtro_mes" type="month">
+        </div>
+      </div>
+
+      <div class="summary-header">
+        <div>
+          <strong>Total gasto no mês selecionado</strong>
+          <p id="contagem-mes">0 despesas registadas</p>
+        </div>
+        <div id="total-mes" class="total-badge">0,00 €</div>
+      </div>
+
+      <ul id="lista-categorias" class="cat-grid" aria-label="Totais por categoria"></ul>
+    </section>
+
+    <section aria-labelledby="titulo-lista">
+      <div class="actions-row" style="margin-block-start: 0; margin-block-end: 1rem; justify-content: space-between;">
+        <h2 id="titulo-lista" style="margin: 0;">Movimentos do mês</h2>
+        <button type="button" id="btn-exportar" class="btn-secondary">Exportar CSV (backup)</button>
+      </div>
+
+      <div tabindex="0" role="region" aria-labelledby="legenda-tabela" class="table-wrapper">
+        <table>
+          <caption id="legenda-tabela">Despesas guardadas no mês ativo</caption>
+          <thead>
+            <tr>
+              <th scope="col">Data</th>
+              <th scope="col">Categoria</th>
+              <th scope="col">Valor</th>
+              <th scope="col">Nota</th>
+              <th scope="col">Ação</th>
+            </tr>
+          </thead>
+          <tbody id="corpo-tabela"></tbody>
+        </table>
+      </div>
+      <p id="estado-vazio" class="empty-state" hidden>Ainda não há despesas neste mês. Adiciona uma acima ou carrega os dados de teste.</p>
+    </section>
+
+    <footer>
+      <strong>Como usar e fazer backup:</strong> 1) Guarda este ficheiro `.html` no computador ou telemóvel e abre-o no navegador (funciona sem internet). 2) Os dados ficam no <code>localStorage</code> deste navegador; se limpares os dados do navegador, perdem-se. 3) Clica em «Exportar CSV (backup)» uma vez por mês — o ficheiro usa <code>;</code> e UTF-8 para abrir direito no Excel em Portugal.
+    </footer>
+  </main>
+
+  <dialog id="dialogo-apagar" aria-labelledby="titulo-dialogo">
+    <h1 id="titulo-dialogo">Apagar esta despesa?</h1>
+    <p id="detalhe-dialogo"></p>
+    <form method="dialog">
+      <div class="dialog-actions">
+        <button value="cancel" class="btn-secondary" autofocus>Cancelar</button>
+        <button value="delete" class="btn-danger">Apagar despesa</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script>
+    (() => {
+      const CHAVE_STORAGE = "ia_na_pratica_despesas_v1";
+      const CATEGORIAS = ["Supermercado", "Casa", "Transportes", "Saúde", "Lazer", "Outros"];
+      const MAX_VALOR = 100000;
+
+      const formatadorEuro = new Intl.NumberFormat("pt-PT", {
+        style: "currency",
+        currency: "EUR"
+      });
+
+      const form = document.getElementById("form-despesa");
+      const campoValor = document.getElementById("campo-valor");
+      const erroValor = document.getElementById("erro-valor");
+      const campoCategoria = document.getElementById("campo-categoria");
+      const campoData = document.getElementById("campo-data");
+      const campoNota = document.getElementById("campo-nota");
+      const filtroMes = document.getElementById("filtro-mes");
+      const estadoAccao = document.getElementById("estado-accao");
+      const totalMesEl = document.getElementById("total-mes");
+      const contagemMesEl = document.getElementById("contagem-mes");
+      const listaCategoriasEl = document.getElementById("lista-categorias");
+      const corpoTabela = document.getElementById("corpo-tabela");
+      const estadoVazio = document.getElementById("estado-vazio");
+      const btnExportar = document.getElementById("btn-exportar");
+      const btnExemplos = document.getElementById("btn-exemplos");
+      const dialogoApagar = document.getElementById("dialogo-apagar");
+      const detalheDialogo = document.getElementById("detalhe-dialogo");
+
+      let idPendenteApagar = null;
+      let valorFoiEditado = false;
+
+      function hojeISO() {
+        const agora = new Date();
+        const ano = agora.getFullYear();
+        const mes = String(agora.getMonth() + 1).padStart(2, "0");
+        const dia = String(agora.getDate()).padStart(2, "0");
+        return `${ano}-${mes}-${dia}`;
+      }
+
+      function lerDespesas() {
+        try {
+          const bruto = localStorage.getItem(CHAVE_STORAGE);
+          if (!bruto) return [];
+          const lista = JSON.parse(bruto);
+          return Array.isArray(lista) ? lista : [];
+        } catch {
+          anunciar("Não foi possível ler os dados guardados no navegador.");
+          return [];
+        }
+      }
+
+      function guardarDespesas(lista) {
+        try {
+          localStorage.setItem(CHAVE_STORAGE, JSON.stringify(lista));
+          return true;
+        } catch {
+          anunciar("Erro ao guardar no navegador (armazenamento cheio ou bloqueado).");
+          return false;
+        }
+      }
+
+      function interpretarValor(texto) {
+        const limpo = String(texto || "").trim().replace(/\s+/g, "").replace(",", ".");
+        if (!limpo) {
+          return { ok: false, mensagem: "Indica um valor em euros (ex.: 12,50)." };
+        }
+        if (!/^\d+(\.\d{1,2})?$/.test(limpo)) {
+          return { ok: false, mensagem: "Usa apenas números com até 2 casas decimais (ex.: 12,50)." };
+        }
+        const numero = Number(limpo);
+        if (!Number.isFinite(numero) || numero <= 0) {
+          return { ok: false, mensagem: "O valor tem de ser maior do que zero." };
+        }
+        if (numero > MAX_VALOR) {
+          return { ok: false, mensagem: "Valor acima de 100 000 € — confirma se não faltou a vírgula." };
+        }
+        return { ok: true, centimos: Math.round(numero * 100) };
+      }
+
+      function mostrarErroValor(mensagem) {
+        erroValor.textContent = mensagem;
+        if (mensagem) {
+          campoValor.setAttribute("aria-invalid", "true");
+          campoValor.setCustomValidity(mensagem);
+        } else {
+          campoValor.removeAttribute("aria-invalid");
+          campoValor.setCustomValidity("");
+        }
+      }
+
+      function anunciar(texto) {
+        estadoAccao.textContent = texto;
+      }
+
+      function formatarDataPT(iso) {
+        const partes = String(iso || "").split("-");
+        if (partes.length !== 3) return iso;
+        return `${partes[2]}/${partes[1]}/${partes[0]}`;
+      }
+
+      function renderizar() {
+        const todas = lerDespesas();
+        const mesAtivo = filtroMes.value || hojeISO().slice(0, 7);
+        const doMes = todas
+          .filter((d) => String(d.data || "").startsWith(mesAtivo))
+          .sort((a, b) => String(b.data).localeCompare(String(a.data)));
+
+        let somaCentimos = 0;
+        const porCategoria = Object.fromEntries(CATEGORIAS.map((c) => [c, 0]));
+        for (const item of doMes) {
+          somaCentimos += item.centimos;
+          const cat = Object.hasOwn(porCategoria, item.categoria) ? item.categoria : "Outros";
+          porCategoria[cat] += item.centimos;
+        }
+
+        totalMesEl.textContent = formatadorEuro.format(somaCentimos / 100);
+        contagemMesEl.textContent =
+          doMes.length === 1 ? "1 despesa registada" : `${doMes.length} despesas registadas`;
+
+        listaCategoriasEl.replaceChildren();
+        for (const cat of CATEGORIAS) {
+          const li = document.createElement("li");
+          li.className = "cat-card";
+          const nomeSpan = document.createElement("span");
+          nomeSpan.textContent = cat;
+          const valorSpan = document.createElement("span");
+          valorSpan.className = "valor-col";
+          valorSpan.textContent = formatadorEuro.format(porCategoria[cat] / 100);
+          li.append(nomeSpan, valorSpan);
+          listaCategoriasEl.append(li);
+        }
+
+        corpoTabela.replaceChildren();
+        estadoVazio.hidden = doMes.length > 0;
+
+        for (const item of doMes) {
+          const tr = document.createElement("tr");
+
+          const thData = document.createElement("th");
+          thData.scope = "row";
+          thData.textContent = formatarDataPT(item.data);
+
+          const tdCat = document.createElement("td");
+          tdCat.textContent = item.categoria;
+
+          const tdVal = document.createElement("td");
+          tdVal.className = "valor-col";
+          tdVal.textContent = formatadorEuro.format(item.centimos / 100);
+
+          const tdNota = document.createElement("td");
+          tdNota.textContent = item.nota || "—";
+
+          const tdAccao = document.createElement("td");
+          const btnApagar = document.createElement("button");
+          btnApagar.type = "button";
+          btnApagar.className = "btn-danger btn-small";
+          btnApagar.textContent = "Apagar";
+          btnApagar.setAttribute(
+            "aria-label",
+            `Apagar despesa de ${formatadorEuro.format(item.centimos / 100)} em ${item.categoria}`
+          );
+          btnApagar.addEventListener("click", () => pedirConfirmacaoApagar(item));
+          tdAccao.append(btnApagar);
+
+          tr.append(thData, tdCat, tdVal, tdNota, tdAccao);
+          corpoTabela.append(tr);
+        }
+      }
+
+      function pedirConfirmacaoApagar(item) {
+        idPendenteApagar = item.id;
+        const resumoNota = item.nota ? ` (${item.nota})` : "";
+        detalheDialogo.textContent = `${formatarDataPT(item.data)} — ${item.categoria}: ${formatadorEuro.format(item.centimos / 100)}${resumoNota}`;
+        dialogoApagar.returnValue = "";
+        dialogoApagar.showModal();
+      }
+
+      dialogoApagar.addEventListener("close", () => {
+        const escolha = dialogoApagar.returnValue;
+        dialogoApagar.returnValue = "";
+        if (escolha === "delete" && idPendenteApagar) {
+          const restantes = lerDespesas().filter((d) => d.id !== idPendenteApagar);
+          if (guardarDespesas(restantes)) {
+            anunciar("Despesa apagada.");
+            renderizar();
+          }
+        }
+        idPendenteApagar = null;
+      });
+
+      campoValor.addEventListener("input", () => {
+        valorFoiEditado = true;
+        if (erroValor.textContent) {
+          const res = interpretarValor(campoValor.value);
+          if (res.ok) mostrarErroValor("");
+        }
+      });
+
+      campoValor.addEventListener("blur", () => {
+        if (!valorFoiEditado && !campoValor.value.trim()) return;
+        const res = interpretarValor(campoValor.value);
+        mostrarErroValor(res.ok ? "" : res.mensagem);
+      });
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const validacao = interpretarValor(campoValor.value);
+        if (!validacao.ok) {
+          mostrarErroValor(validacao.mensagem);
+          campoValor.focus();
+          return;
+        }
+        mostrarErroValor("");
+
+        const dataEscolhida = campoData.value || hojeISO();
+        const nova = {
+          id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
+          data: dataEscolhida,
+          categoria: campoCategoria.value,
+          centimos: validacao.centimos,
+          nota: campoNota.value.trim()
+        };
+
+        const lista = lerDespesas();
+        lista.push(nova);
+        if (guardarDespesas(lista)) {
+          filtroMes.value = dataEscolhida.slice(0, 7);
+          campoValor.value = "";
+          campoNota.value = "";
+          valorFoiEditado = false;
+          anunciar(`Adicionado: ${formatadorEuro.format(nova.centimos / 100)} em ${nova.categoria}.`);
+          renderizar();
+          campoValor.focus();
+        }
+      });
+
+      filtroMes.addEventListener("change", renderizar);
+
+      btnExemplos.addEventListener("click", () => {
+        const mes = filtroMes.value || hojeISO().slice(0, 7);
+        const exemplos = [
+          { data: `${mes}-03`, categoria: "Supermercado", centimos: 4835, nota: "Compras semanais" },
+          { data: `${mes}-07`, categoria: "Casa", centimos: 4690, nota: "Eletricidade" },
+          { data: `${mes}-11`, categoria: "Transportes", centimos: 960, nota: "Portagens Via Verde" },
+          { data: `${mes}-16`, categoria: "Saúde", centimos: 1840, nota: "Farmácia" },
+          { data: `${mes}-21`, categoria: "Lazer", centimos: 1250, nota: "Almoço de sábado" }
+        ].map((item, idx) => ({
+          ...item,
+          id: `exemplo-${Date.now()}-${idx}`
+        }));
+
+        const lista = [...lerDespesas(), ...exemplos];
+        if (guardarDespesas(lista)) {
+          anunciar("Foram adicionadas 5 despesas de teste ao mês selecionado.");
+          renderizar();
+        }
+      });
+
+      btnExportar.addEventListener("click", () => {
+        const lista = lerDespesas();
+        if (lista.length === 0) {
+          anunciar("Não há despesas para exportar.");
+          return;
+        }
+        const escaparCSV = (texto) => `"${String(texto || "").replace(/"/g, '""')}"`;
+        const linhas = ["Data;Categoria;Valor;Nota"];
+        for (const d of lista) {
+          const valorPT = (d.centimos / 100).toFixed(2).replace(".", ",");
+          linhas.push([d.data, escaparCSV(d.categoria), valorPT, escaparCSV(d.nota)].join(";"));
+        }
+        const conteudo = "\uFEFF" + linhas.join("\r\n");
+        const blob = new Blob([conteudo], { type: "text/csv;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = `despesas-backup-${hojeISO()}.csv`;
+        link.click();
+        URL.revokeObjectURL(url);
+        anunciar(`Backup CSV exportado (${lista.length} registos).`);
+      });
+
+      const hoje = hojeISO();
+      campoData.value = hoje;
+      filtroMes.value = hoje.slice(0, 7);
+      renderizar();
+    })();
+  </script>
+</body>
+</html>
