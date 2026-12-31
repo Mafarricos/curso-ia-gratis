@@ -118,7 +118,7 @@ Ver [fontes-gratuitas.md](fontes-gratuitas.md). Resumo:
 - Não precisa de subscrição paga para começar; onde uma ferramenta paga ajuda, indicamos o custo e a alternativa gratuita.
 
 ## Escolher bem onde aprender
-Se considerares formação paga, usa a [checklist de avaliação](avaliar-cursos-pagos.md) para comparar programa, custos totais e proteção do comprador.
+Se considerares formação paga, usa a [checklist de avaliação](cuidados-ao-escolher.md) para comparar programa, custos totais e proteção do comprador.
 
 ## Licença e contribuições
 Texto original deste repositório: CC BY 4.0 (podes partilhar e adaptar com atribuição).  

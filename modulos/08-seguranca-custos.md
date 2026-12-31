@@ -56,7 +56,7 @@ O meu método de verificação: factos / lógica / consequência
 Já é possível imitar a voz de um familiar a partir de segundos de áudio e pedir dinheiro «urgente» por telefone ou WhatsApp. Defesa simples e eficaz: combinem em família uma **palavra-código** para pedidos de dinheiro fora do normal e, perante qualquer pedido urgente, desliga e liga tu para o número guardado. O mesmo vale para mensagens em nome de bancos, Finanças ou SNS a pedir códigos, MB Way ou dados: trata como burla até prova em contrário, confirmando nos canais oficiais que tu próprio abres.
 
 ## Sinais de alerta em qualquer oferta
-Promessas absolutas, urgência artificial, preço riscado permanente, comissões de afiliado não declaradas, programa vago, reembolso pouco claro e resultados sem denominador (quantas pessoas? quantas conseguiram?). Aplica a [checklist de avaliação](../avaliar-cursos-pagos.md) a qualquer formação ou ferramenta paga — incluindo as que te recomendarem com entusiasmo.
+Promessas absolutas, urgência artificial, preço riscado permanente, comissões de afiliado não declaradas, programa vago, reembolso pouco claro e resultados sem denominador (quantas pessoas? quantas conseguiram?). Aplica a [checklist de cuidados ao escolher](../cuidados-ao-escolher.md) a qualquer formação ou ferramenta paga — incluindo as que te recomendarem com entusiasmo.
 
 ## Se correr mal
 - **Colaste algo sensível:** apaga a conversa nas definições do serviço, muda palavras-passe se tiverem sido expostas e, se forem dados de terceiros, avisa-os. Depois ajusta o processo para não repetir.
