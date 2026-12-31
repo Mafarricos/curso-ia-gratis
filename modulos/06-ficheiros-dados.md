@@ -39,7 +39,7 @@ Dados: [COLAR CSV]
 ```
 **Passo 3 — confere (não saltes):** soma tu, na folha de cálculo, o total de uma categoria e compara. Confere o maior movimento contra o extrato original. Se um total não bater, pede: «o total de Supermercado não confere com a minha soma de X; lista os movimentos que incluíste nessa categoria».
 
-**O que observar:** a IA é rápida a classificar e a resumir, mas pode somar mal ou classificar com confiança o que não percebeu. O teu trabalho é conferir amostras e totais — 10 minutos que transformam «acho que gasto muito» em números em que confias.
+**O que observar:** a IA é rápida a classificar e a resumir, mas pode somar mal ou classificar com confiança o que não percebeu. O teu trabalho é conferir amostras e totais — 10 minutos que transformam «acho que gasto muito» em números em que confias. Melhor ainda: pede à IA **a fórmula para a tua folha de cálculo** («dá-me a fórmula para Excel em português de Portugal, com `;`, para somar tudo o que contenha Continente ou Pingo Doce») — assim quem calcula ao cêntimo é a folha, não o modelo.
 
 ## Agora tu, passo a passo
 1. Escolhe um conjunto de dados teu: extrato de um mês, talões de compras, registo de treinos, inventário de casa, lista de clientes (anonimizada).
@@ -67,6 +67,8 @@ Decisão que tomei com isto: ...
 - [ ] Dados anonimizados antes de partilhar; original guardado intocado.
 - [ ] Conferi totais e classificações contra o original e registei erros.
 - [ ] A análise responde a uma pergunta concreta e levou a uma decisão.
+
+Vê uma entrega preenchida, incluindo um erro de soma apanhado na conferência: [exemplo resolvido de análise de dados](../exemplos/analise-dados-exemplo.md).
 
 ## Teste do módulo (passa/não passa)
 Introduz de propósito um erro nos dados (duplica um movimento grande) sem dizeres à IA, e pede a análise outra vez. **Passas se:** o teu processo de conferência apanhar o duplicado. Se não apanhar, o teu ponto de verificação está fraco — reforça-o (ex.: conferir sempre o maior movimento e o total geral contra o extrato).

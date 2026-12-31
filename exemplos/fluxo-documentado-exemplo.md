@@ -1,7 +1,7 @@
 ---
 title: "Exemplo resolvido — Fluxo documentado (módulo 03)"
 parent: "Exemplos resolvidos"
-nav_order: 2
+nav_order: 3
 ---
 
 # Exemplo resolvido — Fluxo documentado (módulo 03)

@@ -36,7 +36,7 @@ tom profissional e direto, PT-PT, máximo 600 palavras; termina com «Próximos 
 
 **Para imagem/vídeo:** descreve como a um fotógrafo — sujeito, ambiente, luz, estilo, o que **não** queres. Gera variantes e escolhe. Nunca uses imagens geradas de pessoas reais como se fossem fotografias, nem imites o estilo de um artista vivo para uso comercial sem verificares os direitos.
 
-Nas versões gratuitas, imagem e sobretudo vídeo têm limites diários, por vezes marca de água e condições de uso comercial próprias — lê as condições da ferramenta antes de usares em trabalho pago. Se publicares imagem, voz ou vídeo gerados que possam ser confundidos com registo real, identifica-os como gerados por IA: é a expectativa crescente das plataformas e da audiência, e protege a tua credibilidade.
+Nas versões gratuitas, imagem e sobretudo vídeo têm limites diários, por vezes marca de água e condições de uso comercial próprias — lê as condições da ferramenta antes de usares em trabalho pago. Se publicares imagem, voz ou vídeo gerados que possam ser confundidos com registo real, identifica-os como gerados por IA: é a expectativa crescente das plataformas, da audiência e das regras europeias (ver [Privacidade, RGPD e regras de IA em Portugal e na UE](../referencia/privacidade-rgpd-e-regras-ue.md)), e protege a tua credibilidade. Para partir de notas de voz ou fotografias tuas, consulta também [Usar voz, fotografia e transcrição](../referencia/voz-imagem-e-reunioes.md).
 
 ## Agora tu, passo a passo
 1. Escolhe uma peça real: relatório, apresentação, publicação para redes sociais do teu projeto/negócio, newsletter, página de produto.

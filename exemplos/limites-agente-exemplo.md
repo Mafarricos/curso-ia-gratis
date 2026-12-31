@@ -1,7 +1,7 @@
 ---
 title: "Exemplo resolvido — Limites de um agente (módulo 04)"
 parent: "Exemplos resolvidos"
-nav_order: 3
+nav_order: 4
 ---
 
 # Exemplo resolvido — Limites de um agente (módulo 04)

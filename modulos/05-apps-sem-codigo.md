@@ -67,6 +67,8 @@ Próxima funcionalidade que pediria: ...
 - [ ] Sei onde estão o ficheiro e os dados, e tenho cópia de segurança.
 - [ ] Testei pelo menos 3 casos maus (vazio, formato errado, reabrir).
 
+Usa o [template de especificação de app](../templates/especificacao-app.md) e vê como se testam e corrigem falhas reais: [exemplo resolvido de app sem código](../exemplos/app-sem-codigo-exemplo.md).
+
 ## Teste do módulo (passa/não passa)
 Pede uma alteração nova que não estava na especificação (ex.: «acrescenta um gráfico de barras por categoria») e integra-a sem perder dados nem partir o resto. **Passas se:** conseguires especificar, testar e, se correr mal, voltar à cópia anterior sozinho. É isto, na prática, «fazer apps sem saber programar»: não é o primeiro pedido, é o ciclo especificar → testar → corrigir.
 

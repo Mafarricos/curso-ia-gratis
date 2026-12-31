@@ -18,6 +18,8 @@ nav_order: 9
 3. **Onde fica guardado?** Lê nas definições: histórico, memória, uso para treino. Ajusta às tuas preferências e revê de vez em quando — as opções mudam.
 4. **E se isto vazar?** Se a consequência for grave, não entra em assistente nenhum, por muito útil que fosse.
 
+Em contexto de trabalho, escola ou negócio em Portugal, vê o enquadramento prático em [Privacidade, RGPD e regras de IA em Portugal e na UE](../referencia/privacidade-rgpd-e-regras-ue.md).
+
 ## Exemplo guiado: auditar as tuas subscrições de IA
 **Passo 1 — lista tudo o que pagas:** assistentes, plataformas de cursos, ferramentas de imagem/vídeo, armazenamento. Para cada uma: valor, periodicidade, data de renovação, e se usaste no último mês.
 **Passo 2 — pede ajuda a decidir (com os teus dados, anonimizados):**
@@ -35,6 +37,8 @@ Antes de usares qualquer resultado importante:
 1. **Factos:** números, datas, nomes, citações — confirma na fonte original. A IA inventa com a mesma confiança com que acerta.
 2. **Lógica:** as conclusões seguem-se dos dados? Pede «quais são os pontos fracos deste raciocínio?»
 3. **Consequência:** se isto estiver errado, o que acontece? Quanto maior o impacto (dinheiro, saúde, reputação, mensagens em teu nome), maior a verificação — e mais humana a decisão final.
+
+Usa o [template de verificação de um resultado](../templates/verificacao.md) sempre que a resposta tiver consequência real.
 
 ## Agora tu, passo a passo
 1. Revê as definições de privacidade do teu assistente (histórico, memória, treino) e ajusta-as conscientemente. Anota o que escolheste e porquê.

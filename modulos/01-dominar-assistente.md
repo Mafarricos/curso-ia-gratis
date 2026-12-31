@@ -72,6 +72,8 @@ O assistente é melhor em: ... / É fraco em: ...
 - [ ] Sei explicar a diferença entre contexto, memória e instruções estáveis.
 - [ ] Tenho a minha lista do que nunca colo, escrita.
 
+Usa o [template de manual pessoal](../templates/manual-pessoal.md) e vê uma entrega preenchida: [exemplo resolvido de manual pessoal](../exemplos/manual-pessoal-exemplo.md).
+
 ## Desafio extra
 Cria um «projeto»/espaço dedicado a um tema recorrente (trabalho, casa, um hobby) com os documentos e instruções desse tema. Compara a qualidade com conversas soltas durante uma semana.
 

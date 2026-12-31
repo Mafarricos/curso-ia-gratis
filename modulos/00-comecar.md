@@ -28,6 +28,8 @@ Se as respostas vierem em português do Brasil («você», «tela», «celular»
 
 A pasta do curso pode ser uma pasta normal no computador ou uma nota no telemóvel. Os ficheiros `.md` sugeridos são texto simples: podes usar `.txt` ou documentos do Word/Google Docs com os mesmos nomes.
 
+Se bloqueares diante da caixa em branco, **fala em vez de escrever**: usa o microfone do assistente no telemóvel, explica o problema durante 45 segundos como a um colega e pede-lhe para organizar o pedido e perguntar o que falta (ver [Usar voz, fotografia e transcrição](../referencia/voz-imagem-e-reunioes.md)).
+
 ## Exemplo guiado: do pedido vago ao pedido útil
 **Pedido vago:** «Escreve um email para o condomínio.»
 O assistente vai inventar o assunto, o tom e provavelmente factos que não existem.
