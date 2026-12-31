@@ -1,3 +1,9 @@
+---
+title: "01 — Dominar um assistente de IA"
+parent: "Módulos"
+nav_order: 2
+---
+
 # 01 — Dominar um assistente de IA
 **Tempo:** 2–3 h · **Entrega:** o teu «manual pessoal» do assistente (1 página)
 
@@ -17,6 +23,8 @@ Um assistente tem três coisas que deves dominar:
 ## Antes de começar
 - Abre as definições do teu assistente e procura: instruções personalizadas, memória, privacidade/treino com as tuas conversas. Lê o que cada opção faz antes de decidir.
 - Regra de ouro de privacidade: **não coles** palavras-passe, dados bancários completos, documentos de identificação nem dados de saúde identificáveis. Para tarefas com dados sensíveis, anonimiza primeiro (módulo 06).
+
+Nem todas as opções existem em todas as contas gratuitas. Se não encontrares «instruções personalizadas», «memória» ou «projetos» nas definições do teu assistente, não é erro teu: guarda as tuas instruções estáveis num documento teu e cola-as no início de cada conversa importante. O efeito é quase o mesmo — e as instruções ficam tuas, não presas a uma ferramenta.
 
 ## Exemplo guiado: transformar o assistente no teu colega
 **Passo 1 — instruções estáveis.** Cola nas instruções personalizadas (adapta):
@@ -63,6 +71,8 @@ O assistente é melhor em: ... / É fraco em: ...
 - [ ] Instruções estáveis configuradas e testadas em 3 tarefas reais.
 - [ ] Sei explicar a diferença entre contexto, memória e instruções estáveis.
 - [ ] Tenho a minha lista do que nunca colo, escrita.
+
+Usa o [template de manual pessoal](../templates/manual-pessoal.md) e vê uma entrega preenchida: [exemplo resolvido de manual pessoal](../exemplos/manual-pessoal-exemplo.md).
 
 ## Desafio extra
 Cria um «projeto»/espaço dedicado a um tema recorrente (trabalho, casa, um hobby) com os documentos e instruções desse tema. Compara a qualidade com conversas soltas durante uma semana.

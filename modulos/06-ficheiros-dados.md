@@ -1,3 +1,9 @@
+---
+title: "06 — Ligar a IA ao teu mundo: ficheiros e folhas de cálculo"
+parent: "Módulos"
+nav_order: 7
+---
+
 # 06 — Ligar a IA ao teu mundo: ficheiros e folhas de cálculo
 **Tempo:** 3 h · **Entrega:** 1 análise dos teus dados, com números conferidos por ti
 
@@ -11,6 +17,10 @@ Antes de colares ou carregares qualquer documento:
 - Remove ou substitui: nome completo, NIF, IBAN, morada, números de cliente/conta, dados de saúde identificáveis.
 - Substitui por etiquetas: [NOME], [CONTA 1]. A análise raramente precisa da identidade; precisa dos números e das categorias.
 - Se o documento for de outra pessoa (clientes, família, trabalho), pergunta-te se tens autorização para o partilhar com um serviço externo. Na dúvida, não partilhes.
+
+**Três armadilhas práticas:** 1) Riscar o nome num PDF com um marcador digital pode deixar o texto escondido por baixo — para anonimizar, trabalha a partir do CSV ou copia só as colunas data/descrição/valor para um documento novo. 2) CSV português usa muitas vezes `;` como separador e vírgula nos decimais (12,50); se a folha de cálculo mostrar tudo numa coluna só, importa com separador `;`. 3) Fotografias de talões podem levar localização nos metadados: fotografa só o papel, sem pessoas nem moradas à volta.
+
+**Sem dados teus à mão?** Treina com estes movimentos fictícios e confere os totais: Supermercado 42,30 + 18,75; Transportes (Via Verde) 9,60; Subscrição música 6,99; Farmácia 23,40; Café 4,50 + 4,50; Transferência recebida 200,00. Totais certos: Supermercado 61,05 · Transportes 9,60 · Subscrições 6,99 · Saúde 23,40 · Lazer 9,00. Se a IA der outros números, já tens o teu primeiro erro para registar.
 
 ## Exemplo guiado: para onde foi o dinheiro este mês
 **Situação:** tens o extrato do banco em PDF/CSV e queres perceber os gastos sem entregar a tua vida a um servidor.
@@ -66,3 +76,7 @@ Transforma 10 talões/faturas em papel (fotografados) numa tabela com data, loja
 
 ## Aprofundar (base gratuita)
 - [Applied AI Foundations — OpenAI Academy](https://academy.openai.com/public/courses/applied-ai-foundations-szsmv), para estruturares o fluxo com pontos de revisão.
+
+## Ver na prática
+
+> **Ver na prática:** o [LuzCerta](../casos-reais.md#luzcerta) trata a fatura e o XLSX como dados: anonimizar antes de partilhar, OCR local e reconciliar os totais antes de decidir.

@@ -1,3 +1,9 @@
+---
+title: "Glossário sem jargão"
+parent: "Referência"
+nav_order: 2
+---
+
 # Glossário sem jargão
 
 Os termos que vais encontrar em qualquer curso, vídeo ou página de preços — explicados pelo que significam para quem usa, não para quem constrói.
@@ -27,6 +33,9 @@ Os termos que vais encontrar em qualquer curso, vídeo ou página de preços —
 | **Fine-tuning** | Treino adicional de um modelo com exemplos específicos. | Quase nunca é o que precisas: instruções, exemplos e documentos resolvem a maioria dos casos. |
 | **Benchmark** | Teste padronizado para comparar modelos. | Útil para tendências, fraco para prever o teu caso. Testa com as tuas tarefas. |
 | **Temperatura / criatividade** | Definição que controla o quanto as respostas variam. | Baixa para factos e formatos rígidos; alta para ideias. Nem todas as apps a expõem. |
+| **Modelo de raciocínio («pensar» / thinking)** | Modo em que o assistente gasta mais segundos a planear e rever passos antes de responder. | Compensa em código, contas, lógica e decisões com várias restrições; é desperdício para emails curtos. |
+| **Artefacto / Canvas** | Painel lateral onde o assistente abre um documento, tabela ou página web editável e pré-visualizável. | Facilita afinar textos longos e testar pequenas apps do módulo 05 sem perderes o fio à conversa. |
+| **Data de corte (knowledge cutoff)** | Data até à qual o modelo foi treinado com informação do mundo. | Para preços, leis, prazos ou versões atuais, exige pesquisa web com fontes abertas por ti. |
 
 ## Três frases que resumem o glossário
 

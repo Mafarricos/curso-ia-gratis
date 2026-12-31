@@ -1,3 +1,9 @@
+---
+title: "08 — Segurança, privacidade, custos e verificação"
+parent: "Módulos"
+nav_order: 9
+---
+
 # 08 — Segurança, privacidade, custos e verificação
 **Tempo:** 2 h · **Entrega:** a tua lista pessoal de limites e custos
 
@@ -45,6 +51,10 @@ Subscrições que pago: ... | Total anual real: ... | Renovações marcadas: sim
 O meu método de verificação: factos / lógica / consequência
 ```
 
+## Burlas com voz e imagem clonadas
+
+Já é possível imitar a voz de um familiar a partir de segundos de áudio e pedir dinheiro «urgente» por telefone ou WhatsApp. Defesa simples e eficaz: combinem em família uma **palavra-código** para pedidos de dinheiro fora do normal e, perante qualquer pedido urgente, desliga e liga tu para o número guardado. O mesmo vale para mensagens em nome de bancos, Finanças ou SNS a pedir códigos, MB Way ou dados: trata como burla até prova em contrário, confirmando nos canais oficiais que tu próprio abres.
+
 ## Sinais de alerta em qualquer oferta
 Promessas absolutas, urgência artificial, preço riscado permanente, comissões de afiliado não declaradas, programa vago, reembolso pouco claro e resultados sem denominador (quantas pessoas? quantas conseguiram?). Aplica a [checklist de cuidados ao escolher](../cuidados-ao-escolher.md) a qualquer formação ou ferramenta paga — incluindo as que te recomendarem com entusiasmo.
 
@@ -66,3 +76,7 @@ Ensina o método dos 3 olhares a outra pessoa com um exemplo real teu. Ensinar �
 
 ## Aprofundar (base gratuita)
 - [AI Fluency: Framework & Foundations — Anthropic](https://academy.claude.com/courses/ai-fluency-framework-foundations), sobretudo a parte de Diligência e uso responsável.
+
+## Ver na prática
+
+> **Ver na prática:** [IA local offline a controlar o PC](../casos-reais.md#ia-local-pc), o [despiste GoodCloud num router GL.iNet](../casos-reais.md#goodcloud) e a [auditoria BadBox](../casos-reais.md#badbox) — auditar segurança com ajuda de IA, com os avisos de cada caso — o [alerta de malware em boxes Mecool](../casos-reais.md#mecool) e o [LuzCerta](../casos-reais.md#luzcerta), onde a fatura com dados pessoais fica no telemóvel.

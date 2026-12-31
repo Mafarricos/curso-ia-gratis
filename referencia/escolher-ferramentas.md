@@ -1,3 +1,9 @@
+---
+title: "Escolher ferramentas sem cair no marketing"
+parent: "Referência"
+nav_order: 3
+---
+
 # Escolher ferramentas sem cair no marketing
 
 Não existe «a melhor IA». Existe a ferramenta certa para a tarefa, o orçamento e o nível de privacidade de que precisas. Este guia dá-te um método de escolha que continua válido quando os nomes mudarem — e vão mudar.

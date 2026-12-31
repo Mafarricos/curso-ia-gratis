@@ -1,3 +1,9 @@
+---
+title: "Template: fluxo repetível"
+parent: "Templates"
+nav_order: 4
+---
+
 # Template: fluxo repetível
 
 Um fluxo por página. Se outra pessoa não conseguir executá-lo só com este documento, está incompleto.

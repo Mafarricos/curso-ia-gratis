@@ -1,3 +1,9 @@
+---
+title: "Template: sessão de estudo com IA"
+parent: "Templates"
+nav_order: 3
+---
+
 # Template: sessão de estudo com IA
 
 Regra: tentas primeiro, a IA corrige e interroga. Se ela fizer o trabalho, não aprendeste.

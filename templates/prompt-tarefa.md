@@ -1,3 +1,9 @@
+---
+title: "Template de prompt reutilizável"
+parent: "Templates"
+nav_order: 6
+---
+
 # Template de prompt reutilizável
 
 ```

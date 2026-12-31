@@ -1,3 +1,9 @@
+---
+title: "Menu de projetos"
+parent: "Projetos"
+nav_order: 2
+---
+
 # Menu de projetos
 
 O [projeto final](agente-pessoal.md) é o fecho do curso. Este menu é para depois — ou para quem prefere aprender construindo. Projetos ordenados por dificuldade, todos fazíveis com ferramentas gratuitas e sem programar, salvo indicação contrária.
@@ -37,3 +43,7 @@ O [projeto final](agente-pessoal.md) é o fecho do curso. Este menu é para depo
 - Se um projeto exige dados de outras pessoas, começa pela versão anonimizada ou só com dados teus.
 - Se ao fim de uma semana de uso real não o abriste, o projeto falhou o teste mais importante — regista porquê e escolhe outro. Abandonar com registo também é aprender.
 - Sobe de nível só quando o anterior estiver em uso. Colecionar projetos começados não é competência; é inventário.
+
+## Ver na prática
+
+> **Ver na prática:** a [ferramenta BadBox de auditoria anti-malware](../casos-reais.md#badbox), projeto público do autor deste curso.

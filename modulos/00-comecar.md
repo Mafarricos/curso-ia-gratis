@@ -1,3 +1,9 @@
+---
+title: "00 — Começar bem"
+parent: "Módulos"
+nav_order: 1
+---
+
 # 00 — Começar bem
 **Tempo:** 1 h · **Entrega:** 3 tarefas reais feitas com IA e verificadas por ti
 
@@ -15,6 +21,14 @@ Mas linguagem natural não é linguagem vaga. A IA generativa prevê texto plaus
 ## Antes de começar
 - Escolhe **um** assistente para este curso (ChatGPT, Claude ou Gemini, versão gratuita chega) e usa sempre o mesmo nos primeiros módulos. Trocar a meio impede-te de perceber o que melhorou: a ferramenta ou tu.
 - Cria uma pasta ou nota chamada «IA na Prática» onde guardas as entregas de cada módulo. O curso constrói-se com o que produzes, não com o que lês.
+
+Precisas de uma conta gratuita num assistente (ChatGPT, Claude ou Gemini): email e palavra-passe chegam, não precisas de cartão. A versão gratuita tem limites diários de mensagens e de ficheiros — se bateres no limite, espera ou continua amanhã; nenhum exercício deste curso exige pagar.
+
+Se as respostas vierem em português do Brasil («você», «tela», «celular»), corrige uma vez e fixa: «Responde sempre em português de Portugal: tu, ecrã, telemóvel, ficheiro.» Repete no início de conversas novas até configurares as instruções estáveis no módulo 01.
+
+A pasta do curso pode ser uma pasta normal no computador ou uma nota no telemóvel. Os ficheiros `.md` sugeridos são texto simples: podes usar `.txt` ou documentos do Word/Google Docs com os mesmos nomes.
+
+Se bloqueares diante da caixa em branco, **fala em vez de escrever**: usa o microfone do assistente no telemóvel, explica o problema durante 45 segundos como a um colega e pede-lhe para organizar o pedido e perguntar o que falta (ver [Usar voz, fotografia e transcrição](../referencia/voz-imagem-e-reunioes.md)).
 
 ## Exemplo guiado: do pedido vago ao pedido útil
 **Pedido vago:** «Escreve um email para o condomínio.»
@@ -68,4 +82,4 @@ Sem olhar para cima, faz uma tarefa nova que nunca fizeste com IA (ex.: preparar
 
 ## Aprofundar (base gratuita)
 - [Introduction to Generative AI — Google Skills](https://www.skills.google/course_templates/536) (45 min): o que é IA generativa e como difere de ML tradicional.
-- [Elements of AI — Universidade de Helsínquia](https://www.elementsofai.com/ie): base conceptual sem programar.
+- [Elements of AI — Universidade de Helsínquia (edição em português de Portugal)](https://www.elementsofai.pt/): base conceptual sem programar.

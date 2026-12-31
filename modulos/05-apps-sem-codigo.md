@@ -1,3 +1,9 @@
+---
+title: "05 — Apps e sites sem saber programar"
+parent: "Módulos"
+nav_order: 6
+---
+
 # 05 — Apps e sites sem saber programar
 **Tempo:** 4–6 h · **Entrega:** 1 app/site pequeno a funcionar, testado por ti
 
@@ -36,6 +42,12 @@ Entrega só o ficheiro completo e, no fim, 3 frases: como abro, onde ficam os da
 5. Guarda o ficheiro e uma cópia de segurança com data. Anota como se abre e como se faz backup dos dados.
 6. Se quiseres publicar: pede à IA as opções gratuitas atuais e os passos, e confirma preços/condições nas páginas oficiais antes de criares contas.
 
+**Guardar a app (o passo onde quase todos ficam presos):** copia todo o código da resposta da IA, cola num editor de texto simples (Bloco de Notas no Windows, TextEdit em modo texto simples no Mac) e guarda como `despesas.html` — a terminação tem de ser `.html`, não `.txt`. Depois faz duplo clique no ficheiro: abre no navegador, sem internet. No telemóvel, envia o ficheiro para ti próprio (email/WhatsApp) e abre-o a partir daí; alguns telemóveis precisam de uma app de ficheiros para isto.
+
+**Onde ficam os dados:** no `localStorage` daquele navegador, naquele aparelho. Se limpares os dados do navegador ou mudares de telemóvel, os dados não vão atrás. É por isso que o botão «exportar CSV» e a cópia de segurança fazem parte da especificação — exporta uma vez por mês.
+
+**Limite honesto desta técnica:** um ficheiro único não partilha dados entre pessoas nem sincroniza entre aparelhos. «Lista partilhável» ou contas de utilizador exigem servidor — fica para depois do curso.
+
 ## Entrega
 ```text
 A minha app: (nome e para que serve, 1 frase)
@@ -63,3 +75,7 @@ Pede à IA que te explique o teu próprio ficheiro em linguagem simples, secçã
 
 ## Aprofundar (base gratuita)
 - [Generative AI for Beginners — Microsoft](https://github.com/microsoft/generative-ai-for-beginners), incluindo a lição de aplicações low-code, para quem quiser ver o lado técnico.
+
+## Ver na prática
+
+> **Ver na prática:** a [primeira versão pública do AutoCut](../casos-reais.md#autocut), o [LuzCerta](../casos-reais.md#luzcerta), app Android aberta para comparar tarifas a partir da fatura, a [ferramenta BadBox](../casos-reais.md#badbox) e a [execução do CleanYourTV](../casos-reais.md#cleanyourtv), projeto open-source de outra pessoa.

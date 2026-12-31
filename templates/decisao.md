@@ -1,3 +1,9 @@
+---
+title: "Template: decidir com ajuda da IA (sem lhe entregar a decisão)"
+parent: "Templates"
+nav_order: 1
+---
+
 # Template: decidir com ajuda da IA (sem lhe entregar a decisão)
 
 ```text

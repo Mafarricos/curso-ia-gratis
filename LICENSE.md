@@ -1,3 +1,8 @@
+---
+title: "Licença"
+nav_order: 11
+---
+
 # Licença
 
 O texto original deste repositório está licenciado sob a licença

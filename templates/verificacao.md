@@ -1,3 +1,9 @@
+---
+title: "Template: verificação de um resultado"
+parent: "Templates"
+nav_order: 7
+---
+
 # Template: verificação de um resultado
 
 Usa antes de usares qualquer resultado com consequência (dinheiro, prazos, mensagens em teu nome, publicação).

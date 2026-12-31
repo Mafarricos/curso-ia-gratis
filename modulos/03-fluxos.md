@@ -1,3 +1,9 @@
+---
+title: "03 — Fluxos repetíveis (antes de agentes)"
+parent: "Módulos"
+nav_order: 4
+---
+
 # 03 — Fluxos repetíveis (antes de agentes)
 **Tempo:** 3 h · **Entrega:** 1 fluxo documentado que outra pessoa consegue executar
 
@@ -36,6 +42,8 @@ Notas: [COLAR]
 4. Executa o fluxo completo **duas vezes** em situações reais. Na primeira, anota tudo o que falhou; ajusta os prompts; na segunda, cronometra.
 5. Documenta em 1 página, como se fosse para um colega te substituir nas férias.
 
+Escolhe uma tarefa que consigas executar **pelo menos 3 vezes nas próximas 2 semanas** (diária ou semanal). Se a tua tarefa candidata é mensal, usa-a para desenhar o fluxo, mas faz as 3 execuções de treino com uma tarefa mais frequente — senão o módulo fica em aberto um mês e perdes o fio.
+
 ## Entrega: o teu fluxo documentado
 ```text
 Tarefa: ... | Frequência: ... | Tempo antes: ... | Tempo com fluxo: ...
@@ -57,6 +65,8 @@ Se falhar: (o que faço quando a IA erra aqui)
 - [ ] Ponto de verificação humana explícito, antes da saída.
 - [ ] Outra pessoa conseguiria executar só com o meu documento.
 
+Vê uma entrega preenchida: [exemplo resolvido de fluxo documentado](../exemplos/fluxo-documentado-exemplo.md).
+
 ## Teste do módulo (passa/não passa)
 Executa o fluxo uma terceira vez **sem improvisar**: segue o teu documento à letra. **Passas se:** o resultado sair utilizável e o tempo for menor do que o «antes» que mediste. Se tiveres de inventar passos pelo caminho, o documento está incompleto — completa-o onde tropeçaste.
 
@@ -65,3 +75,7 @@ Acrescenta ao fluxo um passo de «crítica»: a IA relê a saída à procura de 
 
 ## Aprofundar (base gratuita)
 - [Applied AI Foundations — OpenAI Academy](https://academy.openai.com/public/courses/applied-ai-foundations-szsmv): transformar prompts em fluxos repetíveis com pontos de revisão.
+
+## Ver na prática
+
+> **Ver na prática:** [vender usados parados com ajuda de um assistente](../casos-reais.md#vender-usados) e o [início público do AutoCut](../casos-reais.md#autocut), um fluxo de criador a nascer.

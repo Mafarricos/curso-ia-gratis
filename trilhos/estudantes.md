@@ -1,3 +1,9 @@
+---
+title: "Trilho: estudantes e quem está a aprender"
+parent: "Trilhos por perfil"
+nav_order: 3
+---
+
 # Trilho: estudantes e quem está a aprender
 
 **Para quem:** estuda — escola, universidade, formação profissional ou por conta própria — e quer usar IA para aprender mais depressa, não para fingir que aprendeu.

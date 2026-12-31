@@ -1,3 +1,9 @@
+---
+title: "Falhas frequentes e como as corrigir"
+parent: "Referência"
+nav_order: 5
+---
+
 # Falhas frequentes e como as corrigir
 
 Quase todos os maus resultados com IA caem num punhado de padrões. Aprende a reconhecê-los pelo sintoma e deixas de culpar «a IA» em geral — passas a corrigir a causa certa.
@@ -22,6 +28,10 @@ Quase todos os maus resultados com IA caem num punhado de padrões. Aprende a re
 | Resposta desatualizada sem avisar | Conhecimento do modelo tem data de corte | Para factos atuais, exige pesquisa com fontes e datas |
 | «Não posso ajudar com isso» sem razão aparente | Filtro de segurança ou pedido ambíguo | Reformula com o contexto legítimo explícito; se persistir, muda de abordagem, não insistas à força |
 | Cada vez responde de forma diferente | Variação natural do modelo | Para tarefas repetíveis, fixa formato, exemplos e critérios; testa duas vezes |
+| Responde em PT-BR | O modelo assume a variante maioritária | «Português de Portugal: tu, ecrã, telemóvel, ficheiro» nas instruções estáveis e no pedido |
+| «Atingiste o limite» da versão gratuita | Limite diário de mensagens/ficheiros | Espera, divide a tarefa, ou continua amanhã; nenhum exercício exige pagar |
+| Tabela cola toda numa coluna da folha de cálculo | Separador `;` vs. `,` e vírgula decimal | Importar CSV com separador `;`; pedir à IA tabela em formato TSV |
+| Recusou o ficheiro (tamanho/formato) | Limites da conta gratuita | Divide por mês/secções, cola só as colunas necessárias, ou resume em partes |
 
 ## O diagnóstico em 30 segundos
 

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Página do curso
+    url: https://mafarricos.github.io/curso-ia-gratis/
+    about: Começa pelo diagnóstico e segue os módulos pela ordem.
+  - name: Fontes gratuitas oficiais
+    url: https://github.com/Mafarricos/curso-ia-gratis/blob/main/fontes-gratuitas.md
+    about: Cursos gratuitos da Anthropic, OpenAI, Google e outros, para aprofundar.
