@@ -6,6 +6,8 @@ remote_theme: just-the-docs/just-the-docs@v0.12.0
 plugins:
   - jekyll-remote-theme
   - jekyll-relative-links
+  - jekyll-seo-tag
+  - jekyll-include-cache
 search_enabled: true
 aux_links:
   "YouTube @Carlos___Correia":
@@ -23,6 +25,7 @@ defaults:
       layout: default
 exclude:
   - scripts
+  - tests
   - docs
   - README.md
   - CONTRIBUTING.md
