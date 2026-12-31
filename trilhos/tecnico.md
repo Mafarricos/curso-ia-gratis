@@ -46,3 +46,7 @@ Uma automação pequena e útil, com registo e limite de custo: por exemplo, cla
 ## Fontes gratuitas para continuar
 
 As do [fontes-gratuitas.md](../fontes-gratuitas.md), trilho técnico: Generative AI for Beginners e AI Agents for Beginners (Microsoft, GitHub, MIT) e Agents Course (Hugging Face). Faz um de cada vez, com um projeto teu ao lado — curso técnico sem projeto próprio evapora-se em semanas.
+
+## Ver na prática
+
+> **Ver na prática:** [IA local com Ollama a controlar o PC, offline](../casos-reais.md#ia-local-pc), com os cuidados de controlo do módulo 08.

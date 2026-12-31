@@ -37,3 +37,7 @@ Um fluxo de produção documentado (módulo 03) de uma peça completa, executado
 ## Entrega final do trilho
 
 Fluxo de produção documentado + 3 peças publicadas com verificação registada + lista de limites (o que nunca delegas).
+
+## Ver na prática
+
+> **Ver na prática:** o [início público do AutoCut](../casos-reais.md#autocut), uma app de IA local para criadores na primeira versão.

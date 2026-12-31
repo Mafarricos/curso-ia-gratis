@@ -79,3 +79,7 @@ Segue o [projeto final](../projetos/agente-pessoal.md) e mantém o agente em uso
 ## Aprofundar (base gratuita)
 - [Agents and Workflows — OpenAI Academy](https://academy.openai.com/public/courses/agents-and-workflows-y0qoc): dirigir agentes com contexto, limites e revisão.
 - Trilho técnico: [Agents Course — Hugging Face](https://github.com/huggingface/agents-course) e [AI Agents for Beginners — Microsoft](https://github.com/microsoft/ai-agents-for-beginners).
+
+## Ver na prática
+
+> **Ver na prática:** [um assistente a tratar da venda de usados parados](../casos-reais.md#vender-usados), com os limites do que isso prova.

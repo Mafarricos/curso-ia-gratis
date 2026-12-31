@@ -75,3 +75,7 @@ Acrescenta ao fluxo um passo de «crítica»: a IA relê a saída à procura de 
 
 ## Aprofundar (base gratuita)
 - [Applied AI Foundations — OpenAI Academy](https://academy.openai.com/public/courses/applied-ai-foundations-szsmv): transformar prompts em fluxos repetíveis com pontos de revisão.
+
+## Ver na prática
+
+> **Ver na prática:** [vender usados parados com ajuda de um assistente](../casos-reais.md#vender-usados) e o [início público do AutoCut](../casos-reais.md#autocut), um fluxo de criador a nascer.

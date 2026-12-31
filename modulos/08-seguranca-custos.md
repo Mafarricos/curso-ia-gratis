@@ -76,3 +76,7 @@ Ensina o método dos 3 olhares a outra pessoa com um exemplo real teu. Ensinar �
 
 ## Aprofundar (base gratuita)
 - [AI Fluency: Framework & Foundations — Anthropic](https://academy.claude.com/courses/ai-fluency-framework-foundations), sobretudo a parte de Diligência e uso responsável.
+
+## Ver na prática
+
+> **Ver na prática:** [IA local offline a controlar o PC](../casos-reais.md#ia-local-pc), a [auditoria BadBox](../casos-reais.md#badbox) e o [alerta de malware em boxes Mecool](../casos-reais.md#mecool).

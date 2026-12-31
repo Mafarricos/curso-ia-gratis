@@ -6,6 +6,8 @@ jekyll-relative-links; aqui confirma-se que o ficheiro alvo existe.
 
 Uso: python3 scripts/verificar-links.py
 Sai com código 1 se algum link interno apontar para um ficheiro inexistente.
+Âncoras em links internos (ficheiro.md#ancora) são verificadas contra
+ids explícitos (<a id="ancora">) e títulos do ficheiro alvo.
 Links externos (http/https/mailto) e âncoras puras (#...) são ignorados:
 a validade dos externos confirma-se manualmente na página oficial,
 com data de verificação registada (ver CONTRIBUTING.md).
@@ -31,13 +33,22 @@ def main() -> int:
             alvo = alvo.strip().strip("<>")
             if alvo.startswith(("http://", "https://", "mailto:", "#")):
                 continue
-            caminho = unquote(alvo.split("#", 1)[0])
+            caminho, _, ancora = alvo.partition("#")
+            caminho = unquote(caminho)
             if not caminho:
                 continue
             total += 1
             destino = (md.parent / caminho).resolve()
             if not destino.exists():
                 erros.append(f"{md.relative_to(RAIZ)} -> {alvo}")
+            elif ancora and destino.suffix == ".md":
+                alvo_texto = destino.read_text(encoding="utf-8")
+                ids = set(re.findall(r'<a id="([^"]+)"', alvo_texto))
+                for titulo in re.findall(r"^#{1,6} (.+)$", alvo_texto, re.M):
+                    slug = re.sub(r"[^\w\s-]", "", titulo.lower(), flags=re.UNICODE)
+                    ids.add(re.sub(r"[\s_]+", "-", slug.strip()))
+                if unquote(ancora) not in ids:
+                    erros.append(f"{md.relative_to(RAIZ)} -> {alvo} (âncora inexistente)")
     print(f"Links internos verificados: {total}")
     if erros:
         print("Links partidos:")

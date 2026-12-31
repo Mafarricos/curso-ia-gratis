@@ -7,6 +7,10 @@ plugins:
   - jekyll-remote-theme
   - jekyll-relative-links
 search_enabled: true
+aux_links:
+  "YouTube @Carlos___Correia":
+    - "https://www.youtube.com/@Carlos___Correia"
+aux_links_new_tab: true
 heading_anchors: true
 color_scheme: light
 relative_links:

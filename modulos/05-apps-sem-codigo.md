@@ -75,3 +75,7 @@ Pede à IA que te explique o teu próprio ficheiro em linguagem simples, secçã
 
 ## Aprofundar (base gratuita)
 - [Generative AI for Beginners — Microsoft](https://github.com/microsoft/generative-ai-for-beginners), incluindo a lição de aplicações low-code, para quem quiser ver o lado técnico.
+
+## Ver na prática
+
+> **Ver na prática:** a [primeira versão pública do AutoCut](../casos-reais.md#autocut), a [ferramenta BadBox](../casos-reais.md#badbox) e a [execução do CleanYourTV](../casos-reais.md#cleanyourtv), projeto open-source de outra pessoa.

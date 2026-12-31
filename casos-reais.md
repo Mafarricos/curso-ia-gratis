@@ -1,0 +1,66 @@
+---
+title: "Casos reais: IA na prática"
+nav_order: 5.5
+---
+
+# Casos reais: IA na prática
+
+Casos reais do autor do curso, Carlos Correia, mostrados em vídeo no canal [@Carlos___Correia](https://www.youtube.com/@Carlos___Correia). Servem para veres os módulos aplicados a problemas concretos — incluindo os limites de cada caso e quem fez o quê. Nenhum deles é uma promessa de resultado: são exemplos de método, não de rendimento.
+
+<a id="vender-usados"></a>
+
+## Vender usados parados com ajuda de um assistente
+
+- **O que foi feito:** usar um assistente de IA para tratar do trabalho repetitivo de vender objetos usados que estavam parados em casa — organizar o que havia para vender, preparar anúncios e acompanhar o processo — até as vendas acontecerem.
+- **Ilustra:** [módulo 04 — Assistentes e agentes](modulos/04-agentes.md) e [módulo 03 — Fluxos repetíveis](modulos/03-fluxos.md).
+- **Limite e autoria:** caso do autor. Os cerca de 650 € do vídeo são usados parados transformados em vendas, não rendimento gerado pela IA nem um resultado replicável à vontade: dependem do que cada pessoa tem parado em casa e do mercado. O código de convite mencionado no vídeo já esgotou.
+- **Vídeo:** [Muse/Neo a vender usados](https://youtu.be/p6ZFI8woYV8)
+
+<a id="autocut"></a>
+
+## AutoCut: uma app de IA local, do início
+
+- **O que foi feito:** o início público do AutoCut, uma app de IA que corre localmente, mostrada na sua primeira versão.
+- **Ilustra:** [módulo 03 — Fluxos repetíveis](modulos/03-fluxos.md), [módulo 05 — Apps sem saber programar](modulos/05-apps-sem-codigo.md) e o [trilho de criadores de conteúdo](trilhos/criadores-de-conteudo.md).
+- **Limite e autoria:** projeto do autor, aqui apenas como registo do ponto de partida e da primeira versão pública. Não descreve o estado atual do projeto.
+- **Vídeo:** [AutoCut, app de IA local](https://youtu.be/P9HaTa6Wpr8)
+
+<a id="ia-local-pc"></a>
+
+## IA local a controlar o PC, sem nuvem
+
+- **O que foi feito:** correr um modelo local com Ollama, offline, e usá-lo para controlar tarefas no próprio computador, sem enviar os dados para um serviço externo.
+- **Ilustra:** o [trilho técnico](trilhos/tecnico.md) e o [módulo 08 — Segurança, privacidade, custos e verificação](modulos/08-seguranca-custos.md).
+- **Limite e autoria:** caso do autor. Local não significa automaticamente seguro: um modelo a controlar o PC precisa dos mesmos limites, aprovações e registo que qualquer agente (módulos 04 e 08), e modelos locais pequenos erram mais do que os grandes da nuvem.
+- **Vídeo:** [IA local a controlar o PC](https://youtu.be/oN-qnRzbj_I)
+
+<a id="badbox"></a>
+
+## BadBox: auditar uma TV box contra malware
+
+- **O que foi feito:** uma ferramenta de auditoria anti-malware para Android TV/Google TV, para detetar sinais de infeções conhecidas em boxes e ajudar a decidir o que fazer com o aparelho.
+- **Ilustra:** [módulo 05 — Apps sem saber programar](modulos/05-apps-sem-codigo.md), [módulo 08 — Segurança, privacidade, custos e verificação](modulos/08-seguranca-custos.md) e o [menu de projetos](projetos/menu-de-projetos.md).
+- **Limite e autoria:** projeto do autor, público e aberto: [repositório badbox-tv-audit](https://github.com/Mafarricos/badbox-tv-audit). Auditar não é o mesmo que garantir que um aparelho está limpo; lê as limitações no repositório antes de confiares num resultado.
+- **Vídeo:** [BadBox anti-malware](https://youtu.be/MTn_WrXzEeA)
+
+<a id="cleanyourtv"></a>
+
+## CleanYourTV: executar o projeto de outra pessoa com ajuda de IA
+
+- **O que foi feito:** demonstrar e executar o CleanYourTV, que limpa o excesso de aplicações e publicidade de uma Android TV/Google TV, seguindo o projeto com ajuda de um assistente de IA.
+- **Ilustra:** [módulo 05 — Apps sem saber programar](modulos/05-apps-sem-codigo.md) — neste caso, executar e verificar o trabalho de terceiros em vez de construir do zero.
+- **Limite e autoria:** o CleanYourTV **não é do autor deste curso**: é um projeto open-source de [Gathin23](https://github.com/Gathin23/cleanyourtv), aqui demonstrado e executado com ajuda de IA. Crédito e código são do autor original; confirma sempre a origem antes de executares ferramentas deste tipo no teu aparelho.
+- **Vídeo:** [CleanYourTV](https://youtu.be/-Xe5admIFG0)
+
+<a id="mecool"></a>
+
+## Malware em boxes Mecool: um alerta de segurança real
+
+- **O que foi feito:** um alerta sobre malware encontrado em boxes de TV Mecool e o que isso significa para quem tem um aparelho destes ligado à rede de casa.
+- **Ilustra:** [módulo 08 — Segurança, privacidade, custos e verificação](modulos/08-seguranca-custos.md).
+- **Limite e autoria:** isto é um alerta de segurança real, não um caso de construir com IA. A lição do módulo é a inversa: aparelhos baratos e sem atualizações são uma superfície de risco, e a verificação começa antes da compra.
+- **Vídeo:** [Malware nas boxes Mecool](https://youtu.be/cTIbeyCmQB4)
+
+## Uma nota de honestidade
+
+Nem tudo o que aparece no canal foi feito com IA. O vídeo do Flight Wall Mini, por exemplo, mostra o produto oficial e não uma personalização do autor — por isso não entra nesta página como caso. Quando um caso for de outra pessoa, ou não tiver sido feito com IA, dizemos isso aqui, como no CleanYourTV acima.
