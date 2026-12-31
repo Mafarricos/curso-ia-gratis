@@ -67,3 +67,16 @@ Se considerares formação paga, usa a [checklist de avaliação](avaliar-cursos
 ## Licença e contribuições
 Texto original deste repositório: CC BY 4.0 (podes partilhar e adaptar com atribuição).  
 Links externos mantêm as licenças dos respetivos autores — não copies conteúdo de cursos pagos para cá. Ver [CONTRIBUTING.md](CONTRIBUTING.md).
+
+---
+
+## 👨‍💻 Sobre mim e agradecimentos
+
+Olá, sou o **Carlos Correia**! Sou um entusiasta de tecnologia, geek e developer, apaixonado há anos pelo ecossistema Android TV. Ao longo dos anos tenho defendido e recomendado dispositivos certificados Google TV e Android TV a amigos, família e à comunidade.
+
+Este curso existe porque acredito que hoje a IA já nos ajuda a fazer o que queremos, se falarmos com ela em linguagem natural — e que as bases para isso estão disponíveis gratuitamente nos cursos oficiais da Anthropic, OpenAI, Google, Universidade de Helsínquia, Microsoft e Hugging Face. O que faltava era uma abordagem em português, com exemplos e exercícios da nossa realidade, a ligar tudo no mesmo sítio. É isso que este repositório faz, de forma gratuita e aberta.
+
+### Apoia o meu trabalho:
+Se este curso te for útil e quiseres apoiar o projeto:
+- 📺 **Subscreve e conhece o meu canal de YouTube:** [@Carlos___Correia](https://www.youtube.com/@Carlos___Correia)
+- ⭐ Dá uma estrela a este repositório e partilha-o com quem quer aprender IA em português!
