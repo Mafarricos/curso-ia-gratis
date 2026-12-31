@@ -25,7 +25,6 @@ defaults:
       layout: default
 exclude:
   - scripts
-  - tests
   - docs
   - README.md
   - CONTRIBUTING.md
