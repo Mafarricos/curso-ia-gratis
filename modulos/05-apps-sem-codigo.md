@@ -1,21 +1,65 @@
 # 05 — Apps e sites sem saber programar
-**Tempo:** 4 h · **Entrega:** 1 app/site pequeno a funcionar
+**Tempo:** 4–6 h · **Entrega:** 1 app/site pequeno a funcionar, testado por ti
 
-## Método honesto
+## Objetivo
+- Pedir código à IA como quem encomenda: especificação clara, entregas pequenas, testes teus.
+- Publicar ou guardar o resultado de forma que consigas voltar a abrir e alterar.
+- Perceber o suficiente para não ficares refém: onde está o código, como se muda, o que não tocar.
+
 «Sem código» significa: a IA escreve o código, tu especificas, testas e decides. Se não testares, não sabes se funciona.
 
-1. Especifica em linguagem simples: ecrãs, dados, botões, o que acontece em cada clique.
-2. Pede a versão mais pequena que já é útil (1 ecrã, dados de exemplo).
-3. Testa como utilizador: casos normais, vazios, erros, telemóvel.
-4. Pede correções uma de cada vez, descrevendo o que viste vs. o que esperavas.
-5. Guarda cópia do código e das instruções; publica só quando perceberes o que estás a publicar.
+## Exemplo guiado: um contador de despesas da casa
+**Especificação — copia e adapta (repara: nenhuma linha de código, tudo comportamento):**
+```text
+Quero uma página web simples, num único ficheiro HTML, para registar despesas da casa.
+Funciona no telemóvel e no computador, sem internet depois de aberta, sem contas nem servidores.
+Ecrã principal: formulário com valor (€), categoria (Supermercado, Casa, Transportes, Lazer, Outros), nota opcional e botão «Adicionar».
+Abaixo: lista das despesas do mês atual, total do mês em destaque e total por categoria.
+Guardar os dados no navegador (localStorage) para não se perderem ao fechar.
+Botão para apagar uma despesa, com confirmação. Botão para exportar CSV.
+Português de Portugal, botões grandes, legível com luz do sol: contraste alto.
+Entrega só o ficheiro completo e, no fim, 3 frases: como abro, onde ficam os dados, como faço backup.
+```
+**Testa como um utilizador desconfiado:**
+1. Adiciona 3 despesas reais. Fecha e reabre: continuam lá?
+2. Tenta valor vazio, valor com vírgula (12,50) e valor absurdo (999999). O que acontece?
+3. Apaga uma despesa. Exporta o CSV e abre-o: os valores batem certo com a lista?
+4. Mostra a outra pessoa sem explicares nada: consegue adicionar uma despesa sozinha?
 
-## Ideias de primeira app
-- Planeador semanal pessoal; registo de treinos; lista de compras partilhável; calculadoras da tua área.
+**Corrige em conversa, um problema de cada vez:** «Quando escrevo 12,50 com vírgula, dá erro. Aceita vírgula e ponto como separador decimal, sem mudar o resto.» Pedidos pequenos e cirúrgicos; «refaz tudo melhor» parte o que já funcionava.
 
-## Fonte gratuita
-- [Generative AI for Beginners — Microsoft](https://github.com/microsoft/generative-ai-for-beginners), incluindo a lição de aplicações low-code, para quem quiser ver o lado técnico.
+## Agora tu, passo a passo
+1. Escolhe um problema pequeno e teu: lista de compras partilhável, registo de treinos, calculadora de orçamento de uma obra, página de um pequeno negócio, contador de dias para um evento. Pequeno é requisito, não falta de ambição.
+2. Escreve a especificação com: para quem, ecrãs, dados que guarda, o que acontece sem internet, idioma e como sabes que funciona.
+3. Pede a primeira versão **mínima** (só o ecrã principal a funcionar). Testa. Só depois pede a funcionalidade seguinte.
+4. Testa os casos maus: campos vazios, números estranhos, fechar e reabrir, ecrã pequeno.
+5. Guarda o ficheiro e uma cópia de segurança com data. Anota como se abre e como se faz backup dos dados.
+6. Se quiseres publicar: pede à IA as opções gratuitas atuais e os passos, e confirma preços/condições nas páginas oficiais antes de criares contas.
+
+## Entrega
+```text
+A minha app: (nome e para que serve, 1 frase)
+Ficheiro guardado em: ... | Cópia de segurança em: ...
+Testei: adicionar / apagar / fechar e reabrir / dados errados / outra pessoa usou
+Limitações que conheço: ...
+Próxima funcionalidade que pediria: ...
+```
+
+## Se correr mal
+- **A IA entrega código que não abre:** cola a mensagem de erro exata e pede correção mínima. Sem a mensagem, ela adivinha.
+- **Cada correção parte outra coisa:** volta à cópia de segurança que funcionava e pede mudanças uma de cada vez, dizendo «sem mudar o resto».
+- **Dados desapareceram:** provavelmente estavam só no navegador. É por isso que exportar/backup faz parte da especificação desde o início.
 
 ## Verificação
-- [ ] Funciona no telemóvel e sem os dados de exemplo.
-- [ ] Sei onde os dados ficam guardados e quem os pode ver.
+- [ ] A app abre e faz a tarefa principal, testada por mim e por outra pessoa.
+- [ ] Sei onde estão o ficheiro e os dados, e tenho cópia de segurança.
+- [ ] Testei pelo menos 3 casos maus (vazio, formato errado, reabrir).
+
+## Teste do módulo (passa/não passa)
+Pede uma alteração nova que não estava na especificação (ex.: «acrescenta um gráfico de barras por categoria») e integra-a sem perder dados nem partir o resto. **Passas se:** conseguires especificar, testar e, se correr mal, voltar à cópia anterior sozinho. É isto, na prática, «fazer apps sem saber programar»: não é o primeiro pedido, é o ciclo especificar → testar → corrigir.
+
+## Desafio extra
+Pede à IA que te explique o teu próprio ficheiro em linguagem simples, secção a secção, e marca onde mudarias o título, as cores e as categorias. Faz uma dessas mudanças tu, à mão, numa cópia. Perder o medo do ficheiro vale mais do que a funcionalidade.
+
+## Aprofundar (base gratuita)
+- [Generative AI for Beginners — Microsoft](https://github.com/microsoft/generative-ai-for-beginners), incluindo a lição de aplicações low-code, para quem quiser ver o lado técnico.
