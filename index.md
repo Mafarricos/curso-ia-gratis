@@ -103,7 +103,8 @@ Copiar, preencher, guardar na tua pasta do curso:
 Entregas preenchidas, para veres o nível de detalhe esperado antes de fazeres as tuas:
 
 - [Manual pessoal](exemplos/manual-pessoal-exemplo.md) (módulo 01) · [Biblioteca de prompts](exemplos/biblioteca-de-prompts-exemplo.md) (módulo 02) · [Fluxo documentado](exemplos/fluxo-documentado-exemplo.md) (módulo 03)
-- [Limites de um agente](exemplos/limites-agente-exemplo.md) (módulo 04) · [App sem código](exemplos/app-sem-codigo-exemplo.md) (módulo 05) · [Análise de dados](exemplos/analise-dados-exemplo.md) (módulo 06)
+- [Limites de um agente](exemplos/limites-agente-exemplo.md) (módulo 04) · [App sem código](exemplos/app-sem-codigo-exemplo.md) (módulo 05) · [Análise de dados](exemplos/analise-dados-exemplo.md) (módulo 06) · [Uma peça, três formatos](exemplos/conteudo-tres-formatos-exemplo.md) (módulo 07)
+- Ficheiros prontos para treinar: [app HTML de despesas](exemplos/dados/despesas-exemplo.html) (módulo 05) · [extrato CSV fictício](exemplos/dados/extrato-treino.csv) (módulo 06)
 
 ## Ficaste preso? Feedback
 

@@ -65,6 +65,8 @@ Verificação de factos e direitos: ...
 - [ ] Números e afirmações verificados; imagens com direitos claros.
 - [ ] Li em voz alta e soa a mim, não a um folheto.
 
+Vê como as mesmas notas brutas dão origem a três peças sem enchimento: [exemplo resolvido — uma peça, três formatos](../exemplos/conteudo-tres-formatos-exemplo.md).
+
 ## Teste do módulo (passa/não passa)
 Mostra a peça a alguém do público-alvo sem dizeres como foi feita e pergunta: «O que percebeste? O que farias a seguir?» **Passas se:** a pessoa perceber a mensagem e a ação pretendida. Se elogiar o aspeto mas não souber o que fazer com aquilo, o conteúdo falhou — por muito bonito que esteja.
 

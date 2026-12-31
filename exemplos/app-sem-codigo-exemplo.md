@@ -56,3 +56,5 @@ A primeira versão abriu à primeira, mas falhou em três testes práticos. Em v
 - **Comportamento especificado antes do código:** ecrã, dados, funcionamento offline e backup definidos à partida.
 - **Casos maus testados de propósito:** vírgula portuguesa, acentos no CSV e teste com outra pessoa real.
 - **Cópias numeradas antes de pedir mudanças:** quando a terceira alteração partiu uma função antiga, voltar atrás demorou 10 segundos.
+
+Queres ver e testar um ficheiro HTML único real no teu navegador ou telemóvel? Abre ou guarda a [app de despesas de exemplo (`despesas-exemplo.html`)](dados/despesas-exemplo.html), construída segundo o exemplo guiado do módulo 05.

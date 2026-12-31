@@ -1,3 +1,5 @@
+import csv
+from decimal import Decimal
 import importlib.util
 import tempfile
 import unittest
@@ -91,6 +93,33 @@ class VerificarCursoTests(unittest.TestCase):
     def test_repositorio_real_inteiro_valido(self) -> None:
         _, erros = verificar_links.verificar_repositorio(RAIZ_REPO)
         self.assertEqual(erros, [], f"Erros no repositório real: {erros}")
+
+    def test_ficheiros_de_treino_csv_e_html_consistentes(self) -> None:
+        csv_path = RAIZ_REPO / "exemplos" / "dados" / "extrato-treino.csv"
+        self.assertTrue(csv_path.exists())
+        saidas = Decimal("0")
+        entradas = Decimal("0")
+        linhas = 0
+        with csv_path.open(encoding="utf-8") as f:
+            for row in csv.DictReader(f, delimiter=";"):
+                linhas += 1
+                val = Decimal(row["Valor"].replace(",", "."))
+                if val < 0:
+                    saidas += -val
+                else:
+                    entradas += val
+        self.assertEqual(linhas, 24)
+        self.assertEqual(saidas, Decimal("560.10"))
+        self.assertEqual(entradas, Decimal("1450.00"))
+
+        html_path = RAIZ_REPO / "exemplos" / "dados" / "despesas-exemplo.html"
+        self.assertTrue(html_path.exists())
+        html = html_path.read_text(encoding="utf-8")
+        self.assertIn('lang="pt-PT"', html)
+        self.assertIn("<dialog", html)
+        self.assertIn("localStorage", html)
+        self.assertIn("\\uFEFF", html)
+        self.assertNotIn("onclick=", html)
 
 
 if __name__ == "__main__":

@@ -6,7 +6,7 @@ nav_order: 6
 
 # Exemplo resolvido — Análise de dados anonimizada e conferida (módulo 06)
 
-> Exemplo fictício mas realista: «Tiago» exportou o extrato bancário de novembro em CSV para descobrir quanto gastava realmente em subscrições e pequenas compras recorrentes. Mostra como anonimizar antes de colar e como apanhar erros de soma na folha de cálculo.
+> Exemplo fictício mas realista: «Tiago» exportou o extrato bancário de novembro em CSV para descobrir quanto gastava realmente em subscrições e pequenas compras recorrentes. Podes descarregar e testar exatamente este conjunto de dados em [`extrato-treino.csv`](dados/extrato-treino.csv).
 
 ## 1. Como foi feita a anonimização (antes de abrir o assistente)
 
@@ -14,7 +14,7 @@ nav_order: 6
 2. Numa cópia na folha de cálculo, **apagou** as colunas `Saldo após movimento`, `N.º Conta` e `Referência/IBAN`, deixando só `Data;Descrição;Valor`.
 3. Nas transferências com nomes de pessoas («TRF MB WAY JOAO SILVA»), substituiu o nome por `[PESSOA 1]`, `[SENHORIO]`.
 
-Excerto do que entrou no pedido (28 linhas no total):
+Excerto do que entrou no pedido (os 24 movimentos completos estão em [`extrato-treino.csv`](dados/extrato-treino.csv)):
 
 ```text
 Data;Descrição;Valor
@@ -32,24 +32,25 @@ Data;Descrição;Valor
 ## 2. Entrega registada e erros apanhados na conferência
 
 ```text
-Dados analisados: 28 movimentos de novembro (cópia CSV só com Data, Descrição e Valor).
+Dados analisados: 24 movimentos de novembro (cópia CSV só com Data, Descrição e Valor).
 Anonimização feita: removidos saldo, IBAN, n.º de conta e nomes próprios em MB Way.
 Pergunta que queria responder: quanto pago por mês e por ano em subscrições automáticas
 e se os totais por categoria batem certo com o extrato.
 
 RESPOSTA (após conferência minha):
-- Supermercado: 246,80 € (7 movimentos; maior: 68,50 €)
-- Subscrições detetadas: 5 serviços = 40,95 €/mês (491,40 €/ano!)
-- Transportes: 74,65 € (combustível + portagens + estacionamento)
+- Supermercado: 246,80 € (6 movimentos; maior: 54,20 €)
+- Casa: 109,80 € (3 movimentos) · Saúde: 74,40 € (2 movimentos) · Lazer: 25,50 € (3 movimentos)
+- Transportes: 62,65 € (combustível + 3 movimentos Via Verde)
+- Subscrições detetadas: 5 serviços = 40,95 €/mês (491,40 €/ano!) — total de saídas: 560,10 €
 
 CONFERÊNCIA NA FOLHA DE CÁLCULO (erros que apanhei à IA):
 1. Erro de soma em Supermercado: a IA apresentou 232,60 € porque saltou a linha de
    24/11 («CONTINENTE BOM DIA -14,20») na soma, embora a tivesse listado! Apanhei ao
-   filtrar «CONTINENTE» e «PINGO DOCE» na folha de cálculo.
+   filtrar as lojas de supermercado na folha de cálculo.
 2. Classificação trocada: pôs «VIA VERDE ESTACIONAMENTO» em «Outros» e «VIA VERDE
    PORTAGENS» em «Transportes». Dei a regra «tudo o que começa por VIA VERDE é
    Transportes» e pedi também a fórmula de Excel para o próximo mês:
-   =SOMA.SE(B2:B29; "*VIA VERDE*"; C2:C29)
+   =SOMA.SE(B2:B25; "*VIA VERDE*"; C2:C25)
 
 DECISÃO QUE TOMEI COM ISTO:
 Cancelei no próprio dia «APP FITNESS PRO» (9,99 €/mês, sem uso há 4 meses) e
