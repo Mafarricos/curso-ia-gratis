@@ -1,3 +1,8 @@
+---
+title: "Cuidados ao escolher formação e ferramentas de IA"
+nav_order: 10
+---
+
 # Cuidados ao escolher formação e ferramentas de IA — checklist
 
 Serve para qualquer curso, ferramenta ou subscrição relacionada com IA, gratuita ou paga.
