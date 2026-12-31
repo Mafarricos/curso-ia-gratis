@@ -80,4 +80,4 @@ Sem olhar para cima, faz uma tarefa nova que nunca fizeste com IA (ex.: preparar
 
 ## Aprofundar (base gratuita)
 - [Introduction to Generative AI — Google Skills](https://www.skills.google/course_templates/536) (45 min): o que é IA generativa e como difere de ML tradicional.
-- [Elements of AI — Universidade de Helsínquia](https://www.elementsofai.com/ie): base conceptual sem programar.
+- [Elements of AI — Universidade de Helsínquia (edição em português de Portugal)](https://www.elementsofai.pt/): base conceptual sem programar.

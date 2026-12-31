@@ -2,6 +2,8 @@
 
 IA na Prática — curso gratuito e aberto em português
 
+Por **Carlos Correia**, do canal de YouTube [@Carlos___Correia](https://www.youtube.com/@Carlos___Correia) — onde podes ver estes métodos aplicados em [casos reais](casos-reais.md).
+
 Bases transferíveis, exercícios verificáveis e fontes oficiais gratuitas, tudo no mesmo sítio.
 
 **Começa aqui:** faz o [diagnóstico inicial](referencia/diagnostico-e-planos.md) (10 minutos), escolhe um plano de estudo e, se quiseres, um [trilho](#trilhos-por-perfil) para o teu perfil. Depois segue os módulos pela ordem — cada um termina com uma entrega tua e um teste passa/não passa.
