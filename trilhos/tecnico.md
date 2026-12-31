@@ -1,3 +1,9 @@
+---
+title: "Trilho técnico (opcional): programar e construir com IA"
+parent: "Trilhos por perfil"
+nav_order: 5
+---
+
 # Trilho técnico (opcional): programar e construir com IA
 
 **Para quem:** já programa um pouco — ou quer começar — e quer ir além do assistente: código assistido, APIs, automações e IA local. Este trilho não é necessário para concluir o curso; é a ponte para quem quer construir.

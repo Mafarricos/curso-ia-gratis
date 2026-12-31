@@ -1,3 +1,8 @@
+---
+title: "Fontes gratuitas oficiais"
+nav_order: 9
+---
+
 # Fontes gratuitas oficiais (verificadas em 31-12-2026)
 
 > Critério de inclusão: instituição identificável (empresa que faz o modelo, universidade ou projeto open-source), preço gratuito claro na página oficial, e conteúdo que ensina a fazer.

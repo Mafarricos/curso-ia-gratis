@@ -1,3 +1,9 @@
+---
+title: "03 — Fluxos repetíveis (antes de agentes)"
+parent: "Módulos"
+nav_order: 4
+---
+
 # 03 — Fluxos repetíveis (antes de agentes)
 **Tempo:** 3 h · **Entrega:** 1 fluxo documentado que outra pessoa consegue executar
 
@@ -35,6 +41,8 @@ Notas: [COLAR]
 3. Desenha o fluxo novo: entrada, passos IA (com o prompt exato de cada um), passos teus, ponto de verificação, saída.
 4. Executa o fluxo completo **duas vezes** em situações reais. Na primeira, anota tudo o que falhou; ajusta os prompts; na segunda, cronometra.
 5. Documenta em 1 página, como se fosse para um colega te substituir nas férias.
+
+Escolhe uma tarefa que consigas executar **pelo menos 3 vezes nas próximas 2 semanas** (diária ou semanal). Se a tua tarefa candidata é mensal, usa-a para desenhar o fluxo, mas faz as 3 execuções de treino com uma tarefa mais frequente — senão o módulo fica em aberto um mês e perdes o fio.
 
 ## Entrega: o teu fluxo documentado
 ```text

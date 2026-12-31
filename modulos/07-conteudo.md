@@ -1,3 +1,9 @@
+---
+title: "07 — Conteúdo: relatórios, apresentações, imagem e vídeo"
+parent: "Módulos"
+nav_order: 8
+---
+
 # 07 — Conteúdo: relatórios, apresentações, imagem e vídeo
 **Tempo:** 3–4 h · **Entrega:** 1 peça de conteúdo real, publicada ou pronta a publicar
 
@@ -29,6 +35,8 @@ tom profissional e direto, PT-PT, máximo 600 palavras; termina com «Próximos 
 **Para apresentações:** pede primeiro o guião (1 ideia por diapositivo, título que afirma em vez de anunciar: «Custos subiram 12%» em vez de «Custos»), só depois o desenho. E ensaia em voz alta: diapositivo que não consegues explicar não é teu.
 
 **Para imagem/vídeo:** descreve como a um fotógrafo — sujeito, ambiente, luz, estilo, o que **não** queres. Gera variantes e escolhe. Nunca uses imagens geradas de pessoas reais como se fossem fotografias, nem imites o estilo de um artista vivo para uso comercial sem verificares os direitos.
+
+Nas versões gratuitas, imagem e sobretudo vídeo têm limites diários, por vezes marca de água e condições de uso comercial próprias — lê as condições da ferramenta antes de usares em trabalho pago. Se publicares imagem, voz ou vídeo gerados que possam ser confundidos com registo real, identifica-os como gerados por IA: é a expectativa crescente das plataformas e da audiência, e protege a tua credibilidade.
 
 ## Agora tu, passo a passo
 1. Escolhe uma peça real: relatório, apresentação, publicação para redes sociais do teu projeto/negócio, newsletter, página de produto.

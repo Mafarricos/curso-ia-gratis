@@ -1,3 +1,9 @@
+---
+title: "00 — Começar bem"
+parent: "Módulos"
+nav_order: 1
+---
+
 # 00 — Começar bem
 **Tempo:** 1 h · **Entrega:** 3 tarefas reais feitas com IA e verificadas por ti
 
@@ -15,6 +21,12 @@ Mas linguagem natural não é linguagem vaga. A IA generativa prevê texto plaus
 ## Antes de começar
 - Escolhe **um** assistente para este curso (ChatGPT, Claude ou Gemini, versão gratuita chega) e usa sempre o mesmo nos primeiros módulos. Trocar a meio impede-te de perceber o que melhorou: a ferramenta ou tu.
 - Cria uma pasta ou nota chamada «IA na Prática» onde guardas as entregas de cada módulo. O curso constrói-se com o que produzes, não com o que lês.
+
+Precisas de uma conta gratuita num assistente (ChatGPT, Claude ou Gemini): email e palavra-passe chegam, não precisas de cartão. A versão gratuita tem limites diários de mensagens e de ficheiros — se bateres no limite, espera ou continua amanhã; nenhum exercício deste curso exige pagar.
+
+Se as respostas vierem em português do Brasil («você», «tela», «celular»), corrige uma vez e fixa: «Responde sempre em português de Portugal: tu, ecrã, telemóvel, ficheiro.» Repete no início de conversas novas até configurares as instruções estáveis no módulo 01.
+
+A pasta do curso pode ser uma pasta normal no computador ou uma nota no telemóvel. Os ficheiros `.md` sugeridos são texto simples: podes usar `.txt` ou documentos do Word/Google Docs com os mesmos nomes.
 
 ## Exemplo guiado: do pedido vago ao pedido útil
 **Pedido vago:** «Escreve um email para o condomínio.»

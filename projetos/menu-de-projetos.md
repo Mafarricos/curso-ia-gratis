@@ -1,3 +1,9 @@
+---
+title: "Menu de projetos"
+parent: "Projetos"
+nav_order: 2
+---
+
 # Menu de projetos
 
 O [projeto final](agente-pessoal.md) é o fecho do curso. Este menu é para depois — ou para quem prefere aprender construindo. Projetos ordenados por dificuldade, todos fazíveis com ferramentas gratuitas e sem programar, salvo indicação contrária.

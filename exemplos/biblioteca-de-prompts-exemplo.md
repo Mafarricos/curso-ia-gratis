@@ -1,3 +1,9 @@
+---
+title: "Exemplo resolvido — Biblioteca de prompts (módulo 02)"
+parent: "Exemplos resolvidos"
+nav_order: 1
+---
+
 # Exemplo resolvido — Biblioteca de prompts (módulo 02)
 
 > Exemplo fictício mas realista: «Marta», administrativa numa pequena empresa de serviços. Serve para veres o nível de detalhe de uma entrega bem feita. Copia a estrutura, não o conteúdo — os teus prompts têm de nascer das tuas tarefas.

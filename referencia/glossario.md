@@ -1,3 +1,9 @@
+---
+title: "Glossário sem jargão"
+parent: "Referência"
+nav_order: 2
+---
+
 # Glossário sem jargão
 
 Os termos que vais encontrar em qualquer curso, vídeo ou página de preços — explicados pelo que significam para quem usa, não para quem constrói.

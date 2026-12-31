@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Verifica links internos (ficheiros) em todos os .md do repositório.
 
+Os links .md relativos são convertidos para páginas do site pelo
+jekyll-relative-links; aqui confirma-se que o ficheiro alvo existe.
+
 Uso: python3 scripts/verificar-links.py
 Sai com código 1 se algum link interno apontar para um ficheiro inexistente.
 Links externos (http/https/mailto) e âncoras puras (#...) são ignorados:
@@ -21,6 +24,8 @@ def main() -> int:
     erros = []
     total = 0
     for md in sorted(RAIZ.rglob("*.md")):
+        if "_site" in md.parts or "vendor" in md.parts:
+            continue
         texto = md.read_text(encoding="utf-8")
         for alvo in PADRAO.findall(texto):
             alvo = alvo.strip().strip("<>")
@@ -33,16 +38,6 @@ def main() -> int:
             destino = (md.parent / caminho).resolve()
             if not destino.exists():
                 erros.append(f"{md.relative_to(RAIZ)} -> {alvo}")
-    # Página do curso (docs/index.html): links para ficheiros do repo têm de existir
-    pagina = RAIZ / "docs" / "index.html"
-    if pagina.exists():
-        prefixo = "https://github.com/Mafarricos/curso-ia-gratis/blob/main/"
-        for alvo in re.findall(r'href="([^"]+)"', pagina.read_text(encoding="utf-8")):
-            if alvo.startswith(prefixo):
-                total += 1
-                caminho = unquote(alvo[len(prefixo):].split("#", 1)[0])
-                if not (RAIZ / caminho).exists():
-                    erros.append(f"docs/index.html -> {alvo} (ficheiro inexistente)")
     print(f"Links internos verificados: {total}")
     if erros:
         print("Links partidos:")

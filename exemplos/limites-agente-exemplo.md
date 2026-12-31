@@ -1,3 +1,9 @@
+---
+title: "Exemplo resolvido — Limites de um agente (módulo 04)"
+parent: "Exemplos resolvidos"
+nav_order: 3
+---
+
 # Exemplo resolvido — Limites de um agente (módulo 04)
 
 > Exemplo fictício mas realista, no formato do [template de limites](../templates/limites-agente.md): um assistente de organização de notas do dia, no degrau «propõe, tu aprovas».

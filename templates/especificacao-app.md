@@ -1,3 +1,9 @@
+---
+title: "Template: especificação de uma app/site pequeno"
+parent: "Templates"
+nav_order: 2
+---
+
 # Template: especificação de uma app/site pequeno
 
 Especifica comportamento, não código. Pequeno é requisito: primeira versão mínima, testes teus, cópia de segurança.

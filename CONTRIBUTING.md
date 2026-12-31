@@ -25,10 +25,11 @@ Exercícios soltos vão para o [banco de exercícios](exercicios/banco-de-exerci
 
 Correções de factos com link para a fonte primária são as contribuições mais valiosas de todas.
 
-## Manter a página do curso (GitHub Pages)
+## Manter o site do curso (Jekyll)
 
-A página pública vive em `docs/index.html` e é publicada automaticamente a partir da branch `main`, pasta `docs/`, sempre que algo é fundido — não há passo de publicação manual nem build para correr.
+O site é gerado com Jekyll e o tema just-the-docs em versão fixada em `_config.yml` (`remote_theme`), a partir da raiz do repositório. A página inicial é `index.md`; `README.md` continua a ser a montra no GitHub. Scripts, templates de issues e ficheiros de manutenção estão excluídos da publicação em `_config.yml`.
 
-- **Conteúdo** (módulos, trilhos, referência, exemplos, templates): edita o ficheiro Markdown correspondente e funde na `main`. A página liga para esses ficheiros, por isso o conteúdo novo fica visível sem tocar no HTML.
-- **Estrutura nova** (módulo, trilho ou secção novos): acrescenta também o cartão/link em `docs/index.html` e a entrada no `README.md`, na mesma alteração.
-- **Antes de fundir:** `python3 scripts/verificar-links.py` — verifica os links internos dos Markdown e os links da página para ficheiros do repositório. Se renomeares ou apagares um ficheiro ligado na página, o script acusa.
+- **Conteúdo novo:** cria o ficheiro Markdown na pasta certa com cabeçalho de navegação (`title`, `parent`, `nav_order`) igual ao dos vizinhos. Secção nova precisa também de um `index.md` na pasta com `has_children: true`.
+- **Links internos:** liga sempre para o ficheiro `.md` relativo; o `jekyll-relative-links` converte para a página do site, e o link continua a funcionar no GitHub.
+- **Antes de submeteres:** `python3 scripts/verificar-links.py` e, se tiveres Ruby, `bundle install && bundle exec jekyll build --strict_front_matter`. Cada PR corre ainda o workflow «Build de teste Jekyll», que faz build sem publicar nada.
+- **Atualizar o tema:** muda a versão fixada no `remote_theme` deliberadamente, num PR próprio, e confirma a build verde antes de fundir.

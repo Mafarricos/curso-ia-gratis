@@ -1,3 +1,9 @@
+---
+title: "Projeto final — O teu agente pessoal v1"
+parent: "Projetos"
+nav_order: 1
+---
+
 # Projeto final — O teu agente pessoal v1
 **Tempo:** 1 semana de uso real · **Entrega:** agente em uso, com registo de erros e decisão fundamentada
 

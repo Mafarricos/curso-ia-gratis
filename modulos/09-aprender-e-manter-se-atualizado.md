@@ -1,3 +1,9 @@
+---
+title: "09 — Aprender com IA e manter-se atualizado sem FOMO"
+parent: "Módulos"
+nav_order: 10
+---
+
 # 09 — Aprender com IA e manter-se atualizado sem FOMO
 **Tempo:** 2–3 h + diagnóstico final · **Entrega:** sistema de aprendizagem teu + plano de manutenção de 30 minutos por mês
 
@@ -51,6 +57,8 @@ O campo muda todas as semanas; a tua competência não precisa de mudar ao mesmo
 5. **Atualiza a biblioteca:** prompts que já não usas saem; os que funcionaram entram com o critério de verificação.
 
 **Sinais de que estás a perseguir FOMO em vez de competência:** trocas de ferramenta todos os meses; sabes os nomes dos modelos novos mas não tens um fluxo documentado; pagas três subscrições e usas uma; consomes mais conteúdo sobre IA do que tempo a fazer coisas com ela.
+
+Conta com **45–60 minutos por mês** de manutenção, ou divide: 30 minutos para retestar as 5 tarefas e rever erros, 30 minutos noutro dia para novidade, custos e biblioteca. Trinta minutos para tudo é a receita para não fazer nada.
 
 ## Agora tu, passo a passo
 

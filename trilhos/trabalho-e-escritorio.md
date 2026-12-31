@@ -1,3 +1,9 @@
+---
+title: "Trilho: trabalho e escritório"
+parent: "Trilhos por perfil"
+nav_order: 1
+---
+
 # Trilho: trabalho e escritório
 
 **Para quem:** trabalha com email, reuniões, documentos e folhas de cálculo, e quer recuperar tempo sem entregar dados da empresa a serviços externos.

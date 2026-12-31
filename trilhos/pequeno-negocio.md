@@ -1,3 +1,9 @@
+---
+title: "Trilho: pequeno negócio e trabalho por conta própria"
+parent: "Trilhos por perfil"
+nav_order: 2
+---
+
 # Trilho: pequeno negócio e trabalho por conta própria
 
 **Para quem:** tem um negócio, loja, prática ou atividade independente e faz sozinho o que numa empresa grande são cinco departamentos: atendimento, marketing, orçamentos, contas e presença online.

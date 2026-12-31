@@ -1,3 +1,9 @@
+---
+title: "Template: limites de um agente/assistente"
+parent: "Templates"
+nav_order: 5
+---
+
 # Template: limites de um agente/assistente
 
 Escreve antes de ligares ferramentas ou automações. Cola no início das instruções do agente.

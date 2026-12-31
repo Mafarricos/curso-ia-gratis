@@ -1,0 +1,29 @@
+title: IA na Prática
+description: IA na Prática — curso gratuito e aberto em português
+lang: pt-PT
+baseurl: "/curso-ia-gratis"
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+plugins:
+  - jekyll-remote-theme
+  - jekyll-relative-links
+search_enabled: true
+heading_anchors: true
+color_scheme: light
+relative_links:
+  enabled: true
+  collections: true
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - scripts
+  - docs
+  - README.md
+  - CONTRIBUTING.md
+  - CHANGELOG.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .github

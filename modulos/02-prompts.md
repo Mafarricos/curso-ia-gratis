@@ -1,3 +1,9 @@
+---
+title: "02 — Prompts que dão resultados profissionais"
+parent: "Módulos"
+nav_order: 3
+---
+
 # 02 — Prompts que dão resultados profissionais
 **Tempo:** 2 h · **Entrega:** a tua biblioteca de 5 prompts reutilizáveis, testados
 

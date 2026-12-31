@@ -1,3 +1,9 @@
+---
+title: "Trilho: criadores de conteúdo"
+parent: "Trilhos por perfil"
+nav_order: 4
+---
+
 # Trilho: criadores de conteúdo
 
 **Para quem:** publica texto, imagem, áudio ou vídeo — canal, página, newsletter, redes sociais — e quer produzir mais sem soar a máquina nem publicar factos errados.

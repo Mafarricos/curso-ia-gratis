@@ -1,3 +1,9 @@
+---
+title: "Banco de exercícios"
+parent: "Exercícios"
+nav_order: 1
+---
+
 # Banco de exercícios
 
 Exercícios curtos para praticares entre módulos ou quando um módulo pedir «outra tarefa real». Cada um tem uma entrega verificável: se não conseguires mostrar o resultado e dizer como o verificaste, o exercício não está feito.

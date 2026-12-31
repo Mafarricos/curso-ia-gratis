@@ -1,3 +1,9 @@
+---
+title: "Diagnóstico e planos de estudo"
+parent: "Referência"
+nav_order: 1
+---
+
 # Diagnóstico e planos de estudo
 
 Antes de começares, descobre onde estás. No fim, repete o mesmo diagnóstico: a diferença entre as duas pontuações — com entregas reais pelo meio — vale mais do que qualquer certificado de presença.

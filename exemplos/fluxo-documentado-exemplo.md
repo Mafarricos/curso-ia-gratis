@@ -1,3 +1,9 @@
+---
+title: "Exemplo resolvido — Fluxo documentado (módulo 03)"
+parent: "Exemplos resolvidos"
+nav_order: 2
+---
+
 # Exemplo resolvido — Fluxo documentado (módulo 03)
 
 > Exemplo fictício mas realista, no formato do [template de fluxo](../templates/fluxo-repetivel.md). Repara nos tempos medidos, no ponto de verificação e no registo de erros — é isso que distingue um fluxo de uma intenção.

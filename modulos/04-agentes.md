@@ -1,3 +1,9 @@
+---
+title: "04 — Agentes pessoais com controlo humano"
+parent: "Módulos"
+nav_order: 5
+---
+
 # 04 — Agentes pessoais com controlo humano
 **Tempo:** 4–6 h · **Entrega:** agente/assistente v1 com limites escritos e registo
 
@@ -33,6 +39,8 @@ No fim, pergunta: «Aprovas todos, alguns, ou queres corrigir?»
 pagar a fatura da luz 47 euros até dia 20; ligar ao canalizador por causa da torneira; ideia: fazer uma horta na varanda; comprei ração para o gato 18,50; reunião com a Ana mudou para quinta às 10h
 ```
 **Resultado esperado:** 5 registos propostos em tabela, com a despesa da ração classificada, a fatura com prazo, a tarefa do canalizador sem prazo inventado (deve perguntar ou deixar em branco) e o pedido de aprovação no fim. Se ele «executar» alguma coisa ou inventar o prazo do canalizador, as instruções precisam de reforço — é esse o treino.
+
+**Onde vive o teu agente v1?** Escolhe uma destas três casas, por ordem de simplicidade: 1) uma conversa fixa que reabres todos os dias (funciona em qualquer conta gratuita); 2) as instruções personalizadas do assistente, se a tua conta as tiver; 3) um projeto/espaço dedicado, se existir na tua versão. Em qualquer caso, guarda cópia das instruções e dos limites num ficheiro teu: se trocares de ferramenta, o agente muda contigo em 2 minutos de colar texto.
 
 ## Agora tu, passo a passo
 1. Escolhe **uma** área para o teu agente v1: notas/tarefas, email (rascunhos), estudo, treino ou despesas. Uma só.

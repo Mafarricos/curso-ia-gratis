@@ -1,3 +1,8 @@
+---
+title: "Antes de pagares por um curso de IA"
+nav_order: 10
+---
+
 # Antes de pagares por um curso de IA — checklist
 
 Pontua cada item: ✅ provado · ❓ não claro · ❌ sinal de alerta.

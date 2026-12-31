@@ -1,3 +1,9 @@
+---
+title: "Pesquisar com IA sem ser enganado por ela"
+parent: "Referência"
+nav_order: 4
+---
+
 # Pesquisar com IA sem ser enganado por ela
 
 Um assistente com pesquisa web é excelente a encontrar e resumir — e continua capaz de citar uma página que não diz o que ele afirma. Este é o método para pesquisas em que a resposta importa: compras grandes, regras e prazos, saúde, dinheiro, trabalho.
