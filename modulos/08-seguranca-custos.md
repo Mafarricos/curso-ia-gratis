@@ -46,7 +46,7 @@ O meu método de verificação: factos / lógica / consequência
 ```
 
 ## Sinais de alerta em qualquer oferta
-Promessas absolutas, urgência artificial, preço riscado permanente, comissões de afiliado não declaradas, programa vago, reembolso pouco claro e resultados sem denominador (quantas pessoas? quantas conseguiram?). Aplica a [checklist de avaliação](../avaliar-cursos-pagos.md) a qualquer formação ou ferramenta paga — incluindo as que te recomendarem com entusiasmo.
+Promessas absolutas, urgência artificial, preço riscado permanente, comissões de afiliado não declaradas, programa vago, reembolso pouco claro e resultados sem denominador (quantas pessoas? quantas conseguiram?). Aplica a [checklist de cuidados ao escolher](../cuidados-ao-escolher.md) a qualquer formação ou ferramenta paga — incluindo as que te recomendarem com entusiasmo.
 
 ## Se correr mal
 - **Colaste algo sensível:** apaga a conversa nas definições do serviço, muda palavras-passe se tiverem sido expostas e, se forem dados de terceiros, avisa-os. Depois ajusta o processo para não repetir.
