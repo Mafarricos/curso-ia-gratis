@@ -24,3 +24,11 @@ Exercícios soltos vão para o [banco de exercícios](exercicios/banco-de-exerci
 4. Se alterares factos, preços ou funcionalidades de ferramentas, indica a fonte primária e a data.
 
 Correções de factos com link para a fonte primária são as contribuições mais valiosas de todas.
+
+## Manter a página do curso (GitHub Pages)
+
+A página pública vive em `docs/index.html` e é publicada automaticamente a partir da branch `main`, pasta `docs/`, sempre que algo é fundido — não há passo de publicação manual nem build para correr.
+
+- **Conteúdo** (módulos, trilhos, referência, exemplos, templates): edita o ficheiro Markdown correspondente e funde na `main`. A página liga para esses ficheiros, por isso o conteúdo novo fica visível sem tocar no HTML.
+- **Estrutura nova** (módulo, trilho ou secção novos): acrescenta também o cartão/link em `docs/index.html` e a entrada no `README.md`, na mesma alteração.
+- **Antes de fundir:** `python3 scripts/verificar-links.py` — verifica os links internos dos Markdown e os links da página para ficheiros do repositório. Se renomeares ou apagares um ficheiro ligado na página, o script acusa.

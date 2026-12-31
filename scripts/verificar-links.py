@@ -33,6 +33,16 @@ def main() -> int:
             destino = (md.parent / caminho).resolve()
             if not destino.exists():
                 erros.append(f"{md.relative_to(RAIZ)} -> {alvo}")
+    # Página do curso (docs/index.html): links para ficheiros do repo têm de existir
+    pagina = RAIZ / "docs" / "index.html"
+    if pagina.exists():
+        prefixo = "https://github.com/Mafarricos/curso-ia-gratis/blob/main/"
+        for alvo in re.findall(r'href="([^"]+)"', pagina.read_text(encoding="utf-8")):
+            if alvo.startswith(prefixo):
+                total += 1
+                caminho = unquote(alvo[len(prefixo):].split("#", 1)[0])
+                if not (RAIZ / caminho).exists():
+                    erros.append(f"docs/index.html -> {alvo} (ficheiro inexistente)")
     print(f"Links internos verificados: {total}")
     if erros:
         print("Links partidos:")
