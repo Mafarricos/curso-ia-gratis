@@ -1,0 +1,23 @@
+name: Sugestão
+description: Um exercício, exemplo ou melhoria que tornaria o curso mais útil para iniciantes.
+title: "[Sugestão] "
+labels: ["sugestao"]
+body:
+  - type: textarea
+    id: sugestao
+    attributes:
+      label: A tua sugestão
+      description: O que acrescentavas/mudavas e para quem isso ajuda. Exemplos genéricos, sem depender de casos pessoais específicos.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Módulo existente
+        - Exercício novo
+        - Exemplo resolvido
+        - Trilho por perfil
+        - Página do curso
+        - Outro

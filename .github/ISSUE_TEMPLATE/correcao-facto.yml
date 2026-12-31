@@ -1,0 +1,24 @@
+name: Correção de facto ou link partido
+description: Um facto errado, desatualizado ou um link que não abre. Com fonte primária, é a contribuição mais valiosa.
+title: "[Correção] "
+labels: ["correcao"]
+body:
+  - type: input
+    id: onde
+    attributes:
+      label: Onde está o erro? (ficheiro/módulo e frase)
+    validations:
+      required: true
+  - type: textarea
+    id: erro
+    attributes:
+      label: O que está errado ou desatualizado?
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte primária que o prova (link oficial)
+      description: Página oficial, documentação ou organismo responsável — não um resumo de terceiros.
+    validations:
+      required: true

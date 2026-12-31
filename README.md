@@ -11,6 +11,10 @@ Este curso assenta nos melhores cursos gratuitos oficiais — Anthropic (Claude 
 
 A premissa de partida é simples: **hoje, a IA ajuda-nos a fazer o que queremos se falarmos com ela em linguagem natural.** Não precisas de comandos nem de linguagem técnica para começar — precisas de saber dizer o que queres, dar o contexto certo, corrigir o rumo em conversa e verificar o resultado. É essa competência que este curso treina, módulo a módulo, até conseguires pedir qualquer coisa e julgar o que recebeste. A lista completa, com link direto para cada curso, está em [fontes-gratuitas.md](fontes-gratuitas.md).
 
+## O que isto é (e o que não é)
+
+Isto é uma **referência inicial prática**, não um curso longo de vídeos nem uma certificação. Cada módulo é curto de ler — a profundidade vem de fazeres as entregas com tarefas tuas, verificares e repetires. No total são cerca de **25–35 horas de prática**, ao teu ritmo. Quem só lê sem fazer termina depressa e aprende pouco; quem faz os exercícios fica com biblioteca de prompts, um fluxo documentado, um agente com limites e um portefólio que prova o que sabe fazer.
+
 ## Para quem é
 - Quem nunca usou IA a sério e quer resultados no trabalho e na vida pessoal.
 - Quem já usa ChatGPT/Claude/Gemini mas só faz perguntas soltas.
@@ -27,13 +31,15 @@ A premissa de partida é simples: **hoje, a IA ajuda-nos a fazer o que queremos 
 8. Pesquisar com fontes primárias e confirmar citações antes de decidires.
 9. Aprender temas novos com a IA como tutora — e manter-te atualizado sem perseguir cada lançamento.
 
-## Como usar (4 semanas, ~3–5 h/semana)
+## Como usar (6 semanas, ~4–5 h/semana)
 | Semana | Módulos | Entrega |
 |---|---|---|
-| 1 | 00–02 | 3 tarefas reais feitas e verificadas |
-| 2 | 03–04 | 1 fluxo repetível documentado |
-| 3 | 05–06 | 1 app/site pequeno publicado ou guardado |
-| 4 | 07–09 + projeto | Agente pessoal v1 + lista de limites + diagnóstico final |
+| 1 | 00–01 | 3 tarefas reais verificadas + manual pessoal |
+| 2 | 02–03 | Biblioteca de prompts + 1 fluxo repetível documentado |
+| 3 | 04 | Agente v1 com limites escritos e testado com armadilhas |
+| 4 | 05–06 | 1 app/site pequeno testado + 1 análise conferida |
+| 5 | 07–08 | 1 peça de conteúdo real + lista de limites e custos |
+| 6 | 09 + projeto | Diagnóstico final, portefólio e agente em uso real |
 
 Outros ritmos — 15 minutos por dia ou um fim de semana intensivo — estão em [Diagnóstico e planos](referencia/diagnostico-e-planos.md), com a estrutura da pasta-portefólio onde guardas as entregas.
 
@@ -80,6 +86,16 @@ Copiar, preencher, guardar na tua pasta do curso:
 
 - [Prompt de tarefa](templates/prompt-tarefa.md) · [Verificação de um resultado](templates/verificacao.md) · [Fluxo repetível](templates/fluxo-repetivel.md)
 - [Limites de um agente](templates/limites-agente.md) · [Decidir com ajuda da IA](templates/decisao.md) · [Sessão de estudo](templates/estudo.md) · [Especificação de uma app](templates/especificacao-app.md)
+
+## Exemplos resolvidos
+
+Entregas preenchidas, para veres o nível de detalhe esperado antes de fazeres as tuas:
+
+- [Biblioteca de prompts](exemplos/biblioteca-de-prompts-exemplo.md) (módulo 02) · [Fluxo documentado](exemplos/fluxo-documentado-exemplo.md) (módulo 03) · [Limites de um agente](exemplos/limites-agente-exemplo.md) (módulo 04)
+
+## Ficaste preso? Feedback
+
+Não há comunidade nem acompanhamento individual — a porta de entrada é as [issues do repositório](https://github.com/Mafarricos/curso-ia-gratis/issues/new/choose): «fiquei preso num módulo», correção de facto com fonte, ou sugestão. Os pontos onde as pessoas ficam presas são os primeiros a serem corrigidos no curso.
 
 ## Fontes gratuitas oficiais (a base deste curso)
 Ver [fontes-gratuitas.md](fontes-gratuitas.md). Resumo:

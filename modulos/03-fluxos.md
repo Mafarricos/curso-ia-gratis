@@ -57,6 +57,8 @@ Se falhar: (o que faço quando a IA erra aqui)
 - [ ] Ponto de verificação humana explícito, antes da saída.
 - [ ] Outra pessoa conseguiria executar só com o meu documento.
 
+Vê uma entrega preenchida: [exemplo resolvido de fluxo documentado](../exemplos/fluxo-documentado-exemplo.md).
+
 ## Teste do módulo (passa/não passa)
 Executa o fluxo uma terceira vez **sem improvisar**: segue o teu documento à letra. **Passas se:** o resultado sair utilizável e o tempo for menor do que o «antes» que mediste. Se tiveres de inventar passos pelo caminho, o documento está incompleto — completa-o onde tropeçaste.
 

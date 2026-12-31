@@ -65,6 +65,8 @@ Esta separação — **gerar, depois criticar, só depois corrigir** — é a t�
 - [ ] Cada prompt diz como verificar o resultado.
 - [ ] Outra pessoa conseguiria usar os meus prompts e obter resultado parecido.
 
+Vê uma entrega preenchida: [exemplo resolvido de biblioteca de prompts](../exemplos/biblioteca-de-prompts-exemplo.md).
+
 ## Desafio extra
 Pega no prompt que mais usas e faz 3 versões: rápida (2 linhas), completa (fórmula inteira) e «modo especialista» (com exemplos e critérios). Usa cada uma uma semana e fica com a que ganha no teu caso real.
 

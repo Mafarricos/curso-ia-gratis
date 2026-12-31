@@ -33,13 +33,13 @@ Guarda a folha com a data. Não é um exame: é o teu «antes».
 
 Escolhe pelo tempo que tens de verdade, não pelo que gostavas de ter. Os três terminam com as mesmas entregas; muda o ritmo.
 
-### Plano A — 4 semanas (o plano principal)
+### Plano A — 6 semanas (o plano principal)
 
-3–5 horas por semana, como no [README](../README.md). É o plano recomendado para quem trabalha: dá tempo para usar cada módulo em tarefas reais entre sessões.
+4–5 horas por semana, como no [README](../README.md) — é o tempo que os módulos pedem somados (cerca de 25–35 horas de prática). É o plano recomendado para quem trabalha: dá tempo para usar cada módulo em tarefas reais entre sessões.
 
 ### Plano B — 15 minutos por dia
 
-Para quem não arranja blocos longos. Regra: cada dia fazes **uma** coisa da lista, nunca só lês.
+Para quem não arranja blocos longos. Regra: cada dia fazes **uma** coisa da lista, nunca só lês. É o ritmo mínimo: os módulos de agente e app vão pedir alguns dias extra — conta com 5–6 semanas neste ritmo, não 30 dias corridos.
 
 | Dias | Foco |
 |---|---|

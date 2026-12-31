@@ -1,0 +1,45 @@
+name: Fiquei preso num módulo
+description: Estás a fazer o curso e emperraste. É o feedback mais útil para melhorar o curso.
+title: "[Preso] Módulo "
+labels: ["fiquei-preso"]
+body:
+  - type: dropdown
+    id: modulo
+    attributes:
+      label: Em que módulo ficaste preso?
+      options:
+        - "00 — Começar bem"
+        - "01 — Dominar um assistente"
+        - "02 — Prompts"
+        - "03 — Fluxos repetíveis"
+        - "04 — Agentes"
+        - "05 — Apps sem código"
+        - "06 — Ficheiros e dados"
+        - "07 — Conteúdo"
+        - "08 — Segurança e custos"
+        - "09 — Aprender e manter-se atualizado"
+        - "Outro (trilho, exercício, projeto, página)"
+    validations:
+      required: true
+  - type: textarea
+    id: onde
+    attributes:
+      label: Onde exatamente emperraste?
+      description: O passo, a frase ou o exercício. Cola o pedido que fizeste à IA e a resposta que recebeste, sem dados pessoais.
+    validations:
+      required: true
+  - type: textarea
+    id: tentei
+    attributes:
+      label: O que já tentaste?
+      description: Opcional, mas ajuda a responder-te melhor.
+  - type: dropdown
+    id: assistente
+    attributes:
+      label: Que assistente estás a usar?
+      options:
+        - ChatGPT
+        - Claude
+        - Gemini
+        - Outro
+        - Ainda nenhum
