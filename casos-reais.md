@@ -34,9 +34,23 @@ Casos reais do autor do curso, Carlos Correia, mostrados em vídeo no canal [@Ca
 - **Limite e autoria:** caso do autor. Local não significa automaticamente seguro: um modelo a controlar o PC precisa dos mesmos limites, aprovações e registo que qualquer agente (módulos 04 e 08), e modelos locais pequenos erram mais do que os grandes da nuvem.
 - **Vídeo:** [IA local a controlar o PC](https://youtu.be/oN-qnRzbj_I)
 
+## Auditar segurança com ajuda de IA
+
+Dois casos do mesmo método em pontos diferentes de maturidade: primeiro o despiste básico e cru, depois a ferramenta mais polida. Nos dois, a IA ajuda a investigar — a decisão e a responsabilidade continuam a ser de quem audita.
+
+<a id="goodcloud"></a>
+
+### GoodCloud em routers GL.iNet: despistar o que não devia estar lá
+
+- **O que foi feito:** um script/ferramenta feito com ajuda de IA para despistar processos anormais e ligações suspeitas num router GL.iNet, a propósito do serviço GoodCloud. É um caso mais básico e cru que o BadBox abaixo: mostra o despiste antes da ferramenta polida.
+- **Ilustra:** [módulo 08 — Segurança, privacidade, custos e verificação](modulos/08-seguranca-custos.md).
+- **Aviso:** no vídeo há acesso SSH como root através de um agente. Isto é auditoria avançada e arriscada — **não é receita para iniciante nem para copiar**. Um agente com acesso root pode partir o aparelho ou abrir buracos novos; é exatamente o tipo de limite que o [módulo 04 — Assistentes e agentes](modulos/04-agentes.md) ensina a pôr antes de delegar.
+- **Limite e autoria:** ferramenta do autor, com código **não publicado nem disponibilizado**; este curso não promete acesso ao script. E a recomendação principal para quem tem um router destes continua a ser a simples: atualizar o firmware e seguir a orientação oficial do fabricante.
+- **Vídeo:** [O Perigo Escondido no GoodCloud dos Routers GL.iNet](https://youtu.be/ftQV_qXPJyo)
+
 <a id="badbox"></a>
 
-## BadBox: auditar uma TV box contra malware
+### BadBox: auditar uma TV box contra malware
 
 - **O que foi feito:** uma ferramenta de auditoria anti-malware para Android TV/Google TV, para detetar sinais de infeções conhecidas em boxes e ajudar a decidir o que fazer com o aparelho.
 - **Ilustra:** [módulo 05 — Apps sem saber programar](modulos/05-apps-sem-codigo.md), [módulo 08 — Segurança, privacidade, custos e verificação](modulos/08-seguranca-custos.md) e o [menu de projetos](projetos/menu-de-projetos.md).

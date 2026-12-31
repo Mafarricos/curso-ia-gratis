@@ -79,4 +79,4 @@ Ensina o método dos 3 olhares a outra pessoa com um exemplo real teu. Ensinar �
 
 ## Ver na prática
 
-> **Ver na prática:** [IA local offline a controlar o PC](../casos-reais.md#ia-local-pc), a [auditoria BadBox](../casos-reais.md#badbox) e o [alerta de malware em boxes Mecool](../casos-reais.md#mecool).
+> **Ver na prática:** [IA local offline a controlar o PC](../casos-reais.md#ia-local-pc), o [despiste GoodCloud num router GL.iNet](../casos-reais.md#goodcloud) e a [auditoria BadBox](../casos-reais.md#badbox) — auditar segurança com ajuda de IA, com os avisos de cada caso — e o [alerta de malware em boxes Mecool](../casos-reais.md#mecool).
