@@ -1,10 +1,16 @@
 # Registo de alterações
 
+## 2026-12-31 — Tempos, casos reais e Jekyll
+
+- Enquadramento de tempo revisto e aceite: 30–40 horas de prática em 7–8 semanas no plano principal, somando módulos, diagnóstico, projeto e uso real; ritmos alternativos recalculados para fecharem com o total.
+- Página «Casos reais: IA na prática» com vídeos públicos do autor, autoria e limites exatos, e caixas «Ver na prática» nos módulos e trilhos relevantes.
+- Conversão para Jekyll com tema just-the-docs em versão fixada e navegação por secções.
+
 ## 2026-12-31 — Página, exemplos e feedback
 
 - Página legível do curso em `docs/` (GitHub Pages), pensada para quem chega pelo telemóvel e nunca usou o GitHub.
 - Três exemplos resolvidos de entregas (biblioteca de prompts, fluxo documentado, limites de agente com teste de armadilhas), ligados a partir dos módulos 02–04.
-- Enquadramento honesto de profundidade e tempo (referência inicial prática, 25–35 h) e plano principal corrigido para 6 semanas, coerente com os tempos dos módulos.
+- Enquadramento honesto de profundidade e tempo como referência inicial prática, coerente com os tempos dos módulos (valores revistos na entrada acima).
 - Templates de issues como porta de feedback: «fiquei preso», correção de facto com fonte e sugestão.
 
 ## 2026-12-31 — Camada de referência

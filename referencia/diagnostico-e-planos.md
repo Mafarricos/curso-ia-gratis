@@ -39,29 +39,32 @@ Guarda a folha com a data. Não é um exame: é o teu «antes».
 
 Escolhe pelo tempo que tens de verdade, não pelo que gostavas de ter. Os três terminam com as mesmas entregas; muda o ritmo.
 
-### Plano A — 6 semanas (o plano principal)
+### Plano A — 7–8 semanas (o plano principal)
 
-4–5 horas por semana, como no [README](../README.md) — é o tempo que os módulos pedem somados (cerca de 25–35 horas de prática). É o plano recomendado para quem trabalha: dá tempo para usar cada módulo em tarefas reais entre sessões.
+4–5 horas por semana, como no [README](../README.md) — cerca de 30–40 horas de prática no total, somando módulos (26–33 horas), diagnóstico inicial e final, projeto e uso real entre sessões. É o plano recomendado para quem trabalha: dá tempo para usar cada módulo em tarefas reais entre sessões, e a oitava semana é a margem para o projeto em uso real, não tempo a mais de leitura.
 
-### Plano B — 15 minutos por dia
+### Plano B — 30 minutos por dia
 
-Para quem não arranja blocos longos. Regra: cada dia fazes **uma** coisa da lista, nunca só lês. É o ritmo mínimo: os módulos de agente e app vão pedir alguns dias extra — conta com 5–6 semanas neste ritmo, não 30 dias corridos.
+Para quem não arranja blocos longos. Regra: cada dia fazes **uma** coisa da lista, nunca só lês. As contas têm de fechar: 30–40 horas a 30 minutos por dia são 60–80 dias de prática, ou seja cerca de 10–12 semanas contando dias falhados e os módulos de agente e app, que pedem sessões extra. Se só tiveres 15 minutos por dia, o mesmo total demora o dobro do calendário — é válido, mas conta com isso em vez de prometer um mês.
 
 | Dias | Foco |
 |---|---|
-| 1–3 | Módulo 00: uma tarefa real por dia, com verificação |
-| 4–6 | Módulo 01: instruções estáveis + manual pessoal |
-| 7–10 | Módulo 02: um prompt da biblioteca por dia, testado |
-| 11–14 | Módulo 03: desenhar e executar o fluxo duas vezes |
-| 15–18 | Módulo 04: agente v1 com limites escritos |
-| 19–22 | Módulo 05: app mínima, testes, cópia de segurança |
-| 23–25 | Módulo 06: análise anonimizada e conferida |
-| 26–28 | Módulo 07: uma peça de conteúdo real |
-| 29–30 | Módulo 08 + diagnóstico final |
+| 1–4 | Módulo 00: tarefas reais, uma por dia, com verificação |
+| 5–10 | Módulo 01: instruções estáveis + manual pessoal, testados em tarefas reais |
+| 11–16 | Módulo 02: um prompt da biblioteca por dia, testado e guardado |
+| 17–24 | Módulo 03: desenhar o fluxo e executá-lo pelo menos três vezes |
+| 25–36 | Módulo 04: agente v1 com limites escritos e registo de erros |
+| 37–48 | Módulo 05: app mínima, testes, cópia de segurança |
+| 49–54 | Módulo 06: análise anonimizada e conferida |
+| 55–62 | Módulo 07: uma peça de conteúdo real, revista |
+| 63–66 | Módulo 08: lista de limites e custos |
+| 67–72 | Módulo 09 + projeto em uso real + diagnóstico final |
+
+Quem terminar a tabela nos 60 dias fez as cerca de 30 horas mínimas; as restantes até às 40 são o projeto em uso real e as repetições que os testes pedirem.
 
 ### Plano C — Um fim de semana intensivo
 
-Só para desbloquear, não para dominar: sábado módulos 00–02 com tarefas tuas; domingo módulos 03 e 08 e o desenho do agente (04) sem o ligar a ferramentas. Depois, uma entrega por semana durante um mês, ou o fim de semana evapora-se.
+Só para desbloquear, não para dominar: sábado módulos 00–02 com tarefas tuas; domingo módulos 03 e 08 e o desenho do agente (04) sem o ligar a ferramentas. Depois, uma entrega por semana durante as 6–7 semanas seguintes até fechares as 30–40 horas com projeto e uso real incluídos, ou o fim de semana evapora-se.
 
 ## A pasta do curso é o teu portefólio
 

@@ -20,7 +20,7 @@ A premissa de partida é simples: **hoje, a IA ajuda-nos a fazer o que queremos 
 
 ## O que isto é (e o que não é)
 
-Isto é uma **referência inicial prática**, não um curso longo de vídeos nem uma certificação. Cada módulo é curto de ler — a profundidade vem de fazeres as entregas com tarefas tuas, verificares e repetires. No total são cerca de **25–35 horas de prática**, ao teu ritmo. Quem só lê sem fazer termina depressa e aprende pouco; quem faz os exercícios fica com biblioteca de prompts, um fluxo documentado, um agente com limites e um portefólio que prova o que sabe fazer.
+Isto é uma **referência inicial prática**, não um curso longo de vídeos nem uma certificação. Cada módulo é curto de ler — a profundidade vem de fazeres as entregas com tarefas tuas, verificares e repetires. No total são cerca de **30–40 horas de prática** — módulos, diagnóstico, projeto e uso real incluídos, ao teu ritmo. Quem só lê sem fazer termina depressa e aprende pouco; quem faz os exercícios fica com biblioteca de prompts, um fluxo documentado, um agente com limites e um portefólio que prova o que sabe fazer.
 
 ## Para quem é
 - Quem nunca usou IA a sério e quer resultados no trabalho e na vida pessoal.
@@ -38,17 +38,19 @@ Isto é uma **referência inicial prática**, não um curso longo de vídeos nem
 8. Pesquisar com fontes primárias e confirmar citações antes de decidires.
 9. Aprender temas novos com a IA como tutora — e manter-te atualizado sem perseguir cada lançamento.
 
-## Como usar (6 semanas, ~4–5 h/semana)
+## Como usar (7–8 semanas, ~4–5 h/semana)
 | Semana | Módulos | Entrega |
 |---|---|---|
 | 1 | 00–01 | 3 tarefas reais verificadas + manual pessoal |
 | 2 | 02–03 | Biblioteca de prompts + 1 fluxo repetível documentado |
 | 3 | 04 | Agente v1 com limites escritos e testado com armadilhas |
-| 4 | 05–06 | 1 app/site pequeno testado + 1 análise conferida |
-| 5 | 07–08 | 1 peça de conteúdo real + lista de limites e custos |
-| 6 | 09 + projeto | Diagnóstico final, portefólio e agente em uso real |
+| 4 | 05 | 1 app/site pequeno testado, com cópia de segurança |
+| 5 | 06 + trilho | 1 análise conferida + primeira entrega do teu trilho |
+| 6 | 07–08 | 1 peça de conteúdo real + lista de limites e custos |
+| 7 | 09 + projeto | Diagnóstico final, portefólio e agente em uso real |
+| 8 (se precisares) | Projeto | Segunda semana de uso real, registo de erros revisto e decisão de manter, ajustar ou abandonar |
 
-Outros ritmos — 15 minutos por dia ou um fim de semana intensivo — estão em [Diagnóstico e planos](referencia/diagnostico-e-planos.md), com a estrutura da pasta-portefólio onde guardas as entregas.
+Outros ritmos — 30 minutos por dia ou um fim de semana intensivo seguido de entregas semanais — estão em [Diagnóstico e planos](referencia/diagnostico-e-planos.md), com a estrutura da pasta-portefólio onde guardas as entregas.
 
 Regra de ouro: **cada módulo termina com algo teu feito e um teste prático**, não com vídeos vistos. Se não passares no teste do módulo, repete-o com outra tarefa — é aí que se aprende.
 
